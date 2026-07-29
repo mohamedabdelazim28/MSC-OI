@@ -1,0 +1,314 @@
+.site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: 100%;
+  padding: 2rem;
+  color: var(--base-100);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  z-index: 9999;
+}
+
+
+.site-nav .site-nav-avatar {
+  display: grid;
+  place-items: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  border: 1px solid rgb(var(--electric-navy-rgb) / 0.18);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 35% 28%, rgb(255 255 255 / 0.88), transparent 34%),
+    var(--electric-navy);
+  color: var(--electric-ice);
+  text-decoration: none;
+  box-shadow: 0 0.75rem 2rem rgb(var(--electric-navy-rgb) / 0.18);
+}
+
+.site-nav .site-nav-avatar span {
+  font-family: "Geist Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.site-nav .site-nav-avatar:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+.site-nav[hidden] {
+  display: none;
+}
+
+.site-nav .nav-toggle {
+  min-width: 3.4rem;
+  min-height: var(--touch-target);
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font: inherit;
+}
+
+.site-nav .nav-toggle-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 1.25rem;
+  overflow: hidden;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.site-nav .open-label {
+  transform: translateY(0);
+}
+
+.site-nav .close-label {
+  transform: translateY(0);
+}
+
+.menu-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  max-width: 100%;
+  height: 100svh;
+  overflow: hidden;
+  background-color: var(--base-400);
+  color: var(--base-100);
+  z-index: 9998;
+  will-change: clip-path;
+}
+
+.menu-overlay .menu-content {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  width: 100%;
+  padding: 0 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  will-change: transform, opacity;
+}
+
+.menu-overlay .menu-content p,
+.menu-overlay .menu-content a {
+  text-transform: uppercase;
+  font-family: "PP Neue Montreal";
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: inline-block;
+  color: var(--base-100);
+}
+
+.menu-overlay .menu-col:nth-child(2) {
+  text-align: right;
+}
+
+.menu-overlay .menu-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.menu-overlay .menu-col a,
+.menu-overlay .menu-col p {
+  position: relative;
+  text-decoration: none;
+  overflow: hidden;
+  display: block;
+}
+
+.menu-overlay .split-line {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  will-change: transform;
+}
+
+.menu-overlay .split-line-mask {
+  display: block;
+  overflow: hidden;
+}
+
+.menu-overlay .menu-img {
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 150px;
+  aspect-ratio: 5/7;
+  will-change: transform, opacity;
+}
+
+.menu-overlay .menu-img img {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  transform: translateY(0);
+  will-change: transform;
+}
+
+.menu-overlay .menu-links-wrapper {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: max-content;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  will-change: transform;
+}
+
+.menu-overlay .menu-link {
+  position: relative;
+  will-change: transform;
+  overflow: hidden;
+}
+
+.menu-overlay .menu-link a {
+  position: relative;
+  color: var(--base-100);
+  text-transform: uppercase;
+  text-decoration: none;
+  font-family: "Big Shoulders Display", sans-serif;
+  font-size: 10rem;
+  font-weight: 900;
+  line-height: 0.9;
+  letter-spacing: -0.125rem;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.menu-overlay .menu-link a span:nth-child(2) {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.menu-overlay .link-highlighter {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 400px;
+  height: 0.75rem;
+  background-color: var(--base-500);
+  will-change: transform, width;
+}
+
+.menu-overlay {
+  clip-path: polygon(0% 100%, 100% 100%, 100% 100%, 0% 100%);
+}
+
+.menu-overlay .char {
+  position: relative;
+  display: inline-block;
+  will-change: transform;
+}
+
+.site-nav .nav-toggle-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 2.5rem;
+  overflow: hidden;
+  background-color: var(--base-200);
+  border-radius: 0.5rem;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+  z-index: 2;
+  cursor: pointer;
+}
+
+.site-nav .open-label,
+.site-nav .close-label {
+  position: relative;
+  text-transform: uppercase;
+  font-family: "PP Pangram Sans";
+  font-size: 0.9rem;
+  font-weight: 900;
+  -webkit-font-smoothing: antialiased;
+  -webkit-user-select: none;
+  user-select: none;
+  cursor: pointer;
+  padding: 0.8rem;
+  color: var(--base-400);
+  margin: 0;
+  will-change: transform;
+}
+
+.site-nav .open-label {
+  transform: translateY(0);
+}
+
+.site-nav .close-label {
+  transform: translateY(0);
+}
+
+@media (max-width: 1000px) {
+  .site-nav {
+    left: 0;
+    right: auto;
+    width: 100%;
+    max-width: 100%;
+    justify-content: space-between;
+  }
+.site-nav,
+  .menu-overlay .menu-links-wrapper {
+    padding: 1.25rem;
+  }
+
+  .menu-overlay .menu-content {
+    display: none;
+  }
+
+  .menu-overlay .menu-img,
+  .menu-overlay .link-highlighter {
+    display: none;
+  }
+
+  .menu-overlay .menu-links-wrapper {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .menu-overlay .menu-link a {
+    font-size: 4rem;
+    letter-spacing: -0.05rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .menu-overlay .menu-link a {
+    font-size: 3.25rem;
+  }
+
+  .site-nav,
+  .menu-overlay .menu-links-wrapper {
+    padding: 1rem;
+  }
+}
+@media (max-width: 375px) {
+  .menu-overlay .menu-link a {
+    font-size: 2.75rem;
+    letter-spacing: -0.03rem;
+  }
+}
+
+@media (min-width: 2400px) {
+  .menu-overlay .menu-link a {
+    font-size: 20rem;
+  }
+}

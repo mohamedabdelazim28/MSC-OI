@@ -1,0 +1,1531 @@
+@font-face {
+  font-family: "rader";
+  src: url("/fonts/rader/PPRader-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "rader";
+  src: url("/fonts/rader/PPRader-BoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "rader";
+  src: url("/fonts/rader/PPRader-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "rader";
+  src: url("/fonts/rader/PPRader-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "rader";
+  src: url("/fonts/rader/PPRader-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "rader";
+  src: url("/fonts/rader/PPRader-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "rader";
+  src: url("/fonts/rader/PPRader-Thin.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "rader";
+  src: url("/fonts/rader/PPRader-ThinItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "rader";
+  src: url("/fonts/rader/PPRader-Hairline.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "rader";
+  src: url("/fonts/rader/PPRader-HairlineItalic.ttf") format("truetype");
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-condensed";
+  src: url("/fonts/formula/PPFormula-CondensedBlack.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-condensed";
+  src: url("/fonts/formula/PPFormula-CondensedLight.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-condensed";
+  src: url("/fonts/formula/PPFormula-CondensedItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-condensed";
+  src: url("/fonts/formula/PPFormula-CondensedRegular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-extended";
+  src: url("/fonts/formula/PPFormula-ExtendedBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-extended";
+  src: url("/fonts/formula/PPFormula-ExtendedLight.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-extended";
+  src: url("/fonts/formula/PPFormula-ExtendedItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-extended";
+  src: url("/fonts/formula/PPFormula-ExtendedMedium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula";
+  src: url("/fonts/formula/PPFormula-Extrabold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula";
+  src: url("/fonts/formula/PPFormula-ExtraboldItalic.ttf") format("truetype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula";
+  src: url("/fonts/formula/PPFormula-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula";
+  src: url("/fonts/formula/PPFormula-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula";
+  src: url("/fonts/formula/PPFormula-MediumItalic.ttf") format("truetype");
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-narrow";
+  src: url("/fonts/formula/PPFormula-NarrowBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-narrow";
+  src: url("/fonts/formula/PPFormula-NarrowBoldItalic.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-narrow";
+  src: url("/fonts/formula/PPFormula-NarrowRegular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-narrow";
+  src: url("/fonts/formula/PPFormula-NarrowSemibold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula";
+  src: url("/fonts/formula/PPFormula-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula";
+  src: url("/fonts/formula/PPFormula-RegularItalic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-semicondensed";
+  src: url("/fonts/formula/PPFormula-SemiCondensedLight.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-semicondensed";
+  src: url("/fonts/formula/PPFormula-SemiCondensedItalic.ttf")
+    format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-semicondensed";
+  src: url("/fonts/formula/PPFormula-SemiCondensedMedium.ttf")
+    format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-semicondensed";
+  src: url("/fonts/formula/PPFormula-SemiCondensedThin.ttf") format("truetype");
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "formula-semiextended";
+  src: url("/fonts/formula/PPFormula-SemiExtendedBold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "supply-mono";
+  src: url("/fonts/supply-mono/PPSupplyMono-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "supply-mono";
+  src: url("/fonts/supply-mono/PPSupplyMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "supply-mono";
+  src: url("/fonts/supply-mono/PPSupplyMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "supply-mono";
+  src: url("/fonts/supply-mono/PPSupplyMono-Ultralight.ttf") format("truetype");
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+.msc-vendor-otis {
+  --bg: var(--surface-page);
+  --bg2: var(--surface-muted);
+  --fg: var(--color-brand);
+  --accent1: var(--color-brand);
+  --accent2: var(--color-accent);
+  --accent3: var(--color-violet);
+  --accent4: var(--color-brand-2);
+  --vendor-shadow: var(--color-brand);
+  --vendor-stripe: rgb(var(--color-brand-rgb) / 0.125);
+}
+
+.msc-momentum-shell {
+  background: var(--electric-navy);
+  color: var(--electric-ice);
+  padding: clamp(4rem, 7vw, 6rem) 1.25rem;
+}
+
+.msc-momentum-shell__intro {
+  width: min(100%, 2000px);
+  margin: 0 auto 2rem;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 0.45fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: end;
+}
+
+.msc-momentum-shell__intro .sm {
+  color: var(--electric-cyan);
+}
+
+.msc-momentum-shell__intro h2 {
+  color: var(--electric-ice);
+  max-width: 13ch;
+}
+
+.msc-vendor-otis--momentum .skills {
+  min-height: auto;
+  background: transparent;
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis--momentum .skills .skills-copy {
+  width: min(100%, 2000px);
+  margin: 0 auto;
+  padding: 2rem;
+  background: rgb(var(--electric-ice-rgb) / 0.08);
+  border: 1px solid rgb(var(--electric-cyan-rgb) / 0.3);
+  border-radius: 0.5rem;
+}
+
+.msc-vendor-otis--momentum .skills .skills-copy p {
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis--momentum .skills .skills-copy p:nth-child(even) {
+  color: var(--color-accent);
+}
+
+.msc-vendor-otis .stats {
+  background: var(--electric-mist);
+  color: var(--color-brand);
+}
+
+.msc-vendor-otis .stats .stats-col {
+  border-color: rgb(var(--electric-blue-rgb) / 0.22);
+}
+
+.msc-vendor-otis .services {
+  background: var(--electric-sky);
+}
+
+.msc-vendor-otis .services .service-card-inner {
+  border-color: rgb(var(--electric-blue-rgb) / 0.24);
+  background: var(--electric-mist);
+}
+
+.msc-vendor-otis .services .service-card-content {
+  color: var(--color-brand);
+}
+
+.msc-offerings-shell {
+  background: var(--electric-sky);
+  color: var(--color-brand);
+}
+
+.msc-offerings-shell__eyebrow {
+  color: var(--electric-blue);
+}
+
+/* Final landing offering overrides */
+.msc-offerings-shell {
+  background:
+    radial-gradient(circle at 8% 18%, rgb(var(--electric-cyan-rgb) / 0.22), transparent 22rem),
+    linear-gradient(135deg, var(--electric-navy), var(--color-brand) 52%, #1238d8);
+  color: var(--electric-ice);
+}
+
+.msc-offerings-shell__eyebrow {
+  color: var(--electric-cyan);
+}
+
+.msc-offerings-shell__copy {
+  color: rgb(var(--electric-ice-rgb) / 0.78);
+}
+
+.msc-vendor-otis .services #service-card-1 .service-card-inner,
+.msc-vendor-otis .services #service-card-2 .service-card-inner,
+.msc-vendor-otis .services #service-card-3 .service-card-inner,
+.msc-vendor-otis .services #service-card-4 .service-card-inner {
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.18);
+  box-shadow: 0 28px 70px rgb(var(--electric-navy-rgb) / 0.28);
+}
+
+.msc-vendor-otis .services #service-card-1 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-cyan-rgb) / 0.16), transparent 42%),
+    var(--electric-navy);
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-2 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-ice-rgb) / 0.16), transparent 48%),
+    var(--electric-blue);
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-3 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-blue-rgb) / 0.42), transparent 54%),
+    #060914;
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-4 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-cyan-rgb) / 0.28), transparent 48%),
+    #102b5f;
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services .service-card-content {
+  color: inherit;
+}
+
+.msc-vendor-otis .services .service-card-img {
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+}
+
+.msc-vendor-otis .services .service-card-img img {
+  filter: saturate(1.15) contrast(1.06);
+  opacity: 0.92;
+}
+
+/* Final landing offering overrides */
+.msc-offerings-shell {
+  background:
+    radial-gradient(circle at 8% 18%, rgb(var(--electric-cyan-rgb) / 0.22), transparent 22rem),
+    linear-gradient(135deg, var(--electric-navy), var(--color-brand) 52%, #1238d8);
+  color: var(--electric-ice);
+}
+
+.msc-offerings-shell__eyebrow {
+  color: var(--electric-cyan);
+}
+
+.msc-offerings-shell__copy {
+  color: rgb(var(--electric-ice-rgb) / 0.78);
+}
+
+.msc-vendor-otis .services #service-card-1 .service-card-inner,
+.msc-vendor-otis .services #service-card-2 .service-card-inner,
+.msc-vendor-otis .services #service-card-3 .service-card-inner,
+.msc-vendor-otis .services #service-card-4 .service-card-inner {
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.18);
+  box-shadow: 0 28px 70px rgb(var(--electric-navy-rgb) / 0.28);
+}
+
+.msc-vendor-otis .services #service-card-1 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-cyan-rgb) / 0.16), transparent 42%),
+    var(--electric-navy);
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-2 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-ice-rgb) / 0.16), transparent 48%),
+    var(--electric-blue);
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-3 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-blue-rgb) / 0.42), transparent 54%),
+    #060914;
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-4 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-cyan-rgb) / 0.28), transparent 48%),
+    #102b5f;
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services .service-card-content {
+  color: inherit;
+}
+
+.msc-vendor-otis .services .service-card-img {
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+}
+
+.msc-vendor-otis .services .service-card-img img {
+  filter: saturate(1.15) contrast(1.06);
+  opacity: 0.92;
+}
+
+/* Landing offering refresh */
+.msc-offerings-shell {
+  background:
+    radial-gradient(circle at 8% 18%, rgb(var(--electric-cyan-rgb) / 0.22), transparent 22rem),
+    linear-gradient(135deg, var(--electric-navy), var(--color-brand) 52%, #1238d8);
+  color: var(--electric-ice);
+}
+
+.msc-offerings-shell__eyebrow {
+  color: var(--electric-cyan);
+}
+
+.msc-offerings-shell__copy {
+  color: rgb(var(--electric-ice-rgb) / 0.78);
+}
+
+.msc-vendor-otis .services #service-card-1 .service-card-inner,
+.msc-vendor-otis .services #service-card-2 .service-card-inner,
+.msc-vendor-otis .services #service-card-3 .service-card-inner,
+.msc-vendor-otis .services #service-card-4 .service-card-inner {
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.18);
+  box-shadow: 0 28px 70px rgb(var(--electric-navy-rgb) / 0.28);
+}
+
+.msc-vendor-otis .services #service-card-1 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-cyan-rgb) / 0.16), transparent 42%),
+    var(--electric-navy);
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-2 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-ice-rgb) / 0.16), transparent 48%),
+    var(--electric-blue);
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-3 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-blue-rgb) / 0.42), transparent 54%),
+    #060914;
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-4 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-cyan-rgb) / 0.28), transparent 48%),
+    #102b5f;
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services .service-card-content {
+  color: inherit;
+}
+
+.msc-vendor-otis .services .service-card-img {
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+}
+
+.msc-vendor-otis .services .service-card-img img {
+  filter: saturate(1.15) contrast(1.06);
+  opacity: 0.92;
+}
+
+@media (max-width: 900px) {
+  .msc-momentum-shell__intro {
+    grid-template-columns: 1fr;
+    padding: 0 1.25rem;
+  }
+
+  .msc-vendor-otis--momentum .skills .skills-copy {
+    padding: 1.25rem;
+  }
+}
+
+/* MSC OI electric overrides */
+.msc-momentum-shell {
+  background: var(--electric-navy);
+  color: var(--electric-ice);
+  padding: clamp(4rem, 7vw, 6rem) 1.25rem;
+}
+
+.msc-momentum-shell__intro {
+  width: min(100%, 2000px);
+  margin: 0 auto 2rem;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: minmax(0, 0.45fr) minmax(0, 1fr);
+  gap: 2rem;
+  align-items: end;
+}
+
+.msc-momentum-shell__intro .sm {
+  color: var(--electric-cyan);
+}
+
+.msc-momentum-shell__intro h2 {
+  color: var(--electric-ice);
+  max-width: 13ch;
+}
+
+.msc-vendor-otis--momentum .skills {
+  min-height: auto;
+  background: transparent;
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis--momentum .skills .skills-copy {
+  width: min(100%, 2000px);
+  margin: 0 auto;
+  padding: 2rem;
+  background: rgb(var(--electric-ice-rgb) / 0.08);
+  border: 1px solid rgb(var(--electric-cyan-rgb) / 0.3);
+  border-radius: 0.5rem;
+}
+
+.msc-vendor-otis--momentum .skills .skills-copy p {
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis--momentum .skills .skills-copy p:nth-child(even) {
+  color: var(--color-accent);
+}
+
+.msc-vendor-otis .stats {
+  background: var(--electric-mist);
+  color: var(--color-brand);
+}
+
+.msc-vendor-otis .stats .stats-col {
+  border-color: rgb(var(--electric-blue-rgb) / 0.22);
+}
+
+.msc-vendor-otis .services {
+  background: var(--electric-sky);
+}
+
+.msc-vendor-otis .services .service-card-inner {
+  border-color: rgb(var(--electric-blue-rgb) / 0.24);
+  background: var(--electric-mist);
+}
+
+.msc-vendor-otis .services .service-card-content {
+  color: var(--color-brand);
+}
+
+.msc-offerings-shell {
+  background: var(--electric-sky);
+  color: var(--color-brand);
+}
+
+.msc-offerings-shell__eyebrow {
+  color: var(--electric-blue);
+}
+
+@media (max-width: 900px) {
+  .msc-momentum-shell__intro {
+    grid-template-columns: 1fr;
+    padding: 0 1.25rem;
+  }
+
+  .msc-vendor-otis--momentum .skills .skills-copy {
+    padding: 1.25rem;
+  }
+}
+
+.msc-vendor-otis * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.msc-vendor-otis {
+  background-color: var(--bg);
+  color: var(--fg);
+}
+
+.msc-vendor-otis img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.msc-vendor-otis h1,
+.msc-vendor-otis h2,
+.msc-vendor-otis h3 {
+  text-transform: uppercase;
+  font-family: "rader";
+  font-style: italic;
+  line-height: 0.95;
+}
+
+.msc-vendor-otis h1 {
+  font-size: 5rem;
+}
+
+.msc-vendor-otis h2 {
+  font-size: 4rem;
+}
+
+.msc-vendor-otis h3 {
+  font-size: 2rem;
+}
+
+.msc-vendor-otis a {
+  text-decoration: none;
+  color: var(--fg);
+}
+
+.msc-vendor-otis p,
+.msc-vendor-otis p.ss {
+  font-family: "formula-narrow";
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.125;
+}
+
+.msc-vendor-otis p.mn {
+  text-transform: uppercase;
+  font-family: "supply-mono";
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.125;
+}
+
+/* contact cta */
+.msc-vendor-otis .contact-cta {
+  position: relative;
+  width: 100vw;
+  height: 100svh;
+  padding: 2em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.msc-vendor-otis .contact-cta .contact-button {
+  position: relative;
+  width: 60%;
+  height: 300px;
+  border: 0.75em solid var(--vendor-shadow);
+  border-radius: 20em;
+  background: linear-gradient(
+    45deg,
+    var(--accent1),
+    var(--accent2),
+    var(--accent3),
+    var(--accent4)
+  );
+  background-size: 400% 400%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  transition: transform 0.2s ease;
+  animation: gradientMove 10s ease-in-out infinite;
+  box-shadow: 10px 10px 0px 5px var(--vendor-shadow);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.msc-vendor-otis .contact-cta a {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+}
+
+.msc-vendor-otis .contact-cta .contact-button::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200%;
+  height: 100%;
+  background: repeating-linear-gradient(
+    45deg,
+    var(--vendor-stripe) 0px,
+    var(--vendor-stripe) 15px,
+    transparent 15px,
+    transparent 30px
+  );
+  animation: stripeMove 30s linear infinite;
+}
+
+.msc-vendor-otis .contact-cta .contact-text-small {
+  position: relative;
+  z-index: 1;
+}
+
+.msc-vendor-otis .contact-cta .contact-text-large {
+  position: relative;
+  z-index: 1;
+}
+
+.msc-vendor-otis .contact-cta .contact-text-large h1 {
+  font-size: 7rem;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes stripeMove {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0%);
+  }
+}
+
+@media (max-width: 1000px) {
+  .msc-vendor-otis h1 {
+    font-size: 2.5rem;
+  }
+
+  .msc-vendor-otis .contact-cta {
+    height: max-content;
+    padding: 8em 2em;
+  }
+
+  .msc-vendor-otis .contact-cta .contact-button {
+    width: 95%;
+    height: 250px;
+    gap: 1em;
+    border-radius: 2em;
+  }
+
+  .msc-vendor-otis .contact-cta .contact-text-small {
+    width: 75%;
+    text-align: center;
+  }
+
+  .msc-vendor-otis .contact-cta .contact-text-large h1 {
+    font-size: 3rem;
+  }
+}
+
+/* about - hero */
+.msc-vendor-otis .about-hero {
+  position: relative;
+  width: 100vw;
+  height: 100svh;
+  padding: 8em 2em 6em 2em;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--fg);
+  color: var(--bg);
+  overflow: hidden;
+}
+
+.msc-vendor-otis .about-hero .about-hero-header {
+  text-align: center;
+}
+
+.msc-vendor-otis .about-hero .about-hero-header h1 {
+  font-size: 7.5rem;
+}
+
+.msc-vendor-otis .about-hero .about-hero-bio {
+  text-align: center;
+  width: 50%;
+}
+
+.msc-vendor-otis .about-hero .about-hero-portrait {
+  position: absolute;
+  top: 55%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(10deg);
+  width: 15%;
+  aspect-ratio: 5/7;
+  border-radius: 1em;
+  overflow: hidden;
+  border: 0.25em solid var(--accent3);
+  outline: 0.25em solid var(--accent1);
+}
+
+.msc-vendor-otis .about-hero .about-hero-bio {
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
+
+/* about - about copy */
+.msc-vendor-otis .about-copy {
+  position: relative;
+  width: 100vw;
+  height: 100%;
+  padding: 8em 2em 8em 2em;
+}
+
+.msc-vendor-otis .about-copy .about-copy-content {
+  text-align: center;
+  width: 50%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--accent1);
+  color: var(--text-inverse);
+  border: 0.25em solid var(--fg);
+  border-radius: 1em;
+  padding: 3em 2em;
+  gap: 2em;
+}
+
+.msc-vendor-otis .about-copy .about-copy-content h3 {
+  font-weight: 400;
+}
+
+.msc-vendor-otis .about-copy .about-copy-content h3 span {
+  font-weight: 900;
+}
+
+.msc-vendor-otis .about-copy .tag {
+  position: absolute;
+  width: max-content;
+  background-color: var(--fg);
+  border-radius: 0.5em;
+}
+
+.msc-vendor-otis .about-copy .tag p {
+  text-transform: uppercase;
+  color: var(--bg);
+  font-size: 1rem;
+  padding: 0.75em 0.5em 0.5em 0.5em;
+}
+
+.msc-vendor-otis .about-copy #tag-1 {
+  top: 50%;
+  left: 25%;
+  transform: translate(-50%, -50%) rotate(20deg);
+}
+
+.msc-vendor-otis .about-copy #tag-2 {
+  top: 65%;
+  left: 10%;
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
+.msc-vendor-otis .about-copy #tag-3 {
+  top: 50%;
+  left: 75%;
+  transform: translate(-50%, -50%) rotate(5deg);
+}
+
+.msc-vendor-otis .about-copy #tag-4 {
+  top: 75%;
+  left: 50%;
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.msc-vendor-otis .about-copy #tag-5 {
+  top: 100%;
+  left: 80%;
+  transform: translate(-50%, -50%) rotate(-60deg);
+}
+
+/* about - skills */
+.msc-vendor-otis .skills {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 4em 2em 4em 2em;
+}
+
+.msc-vendor-otis .skills .skills-copy {
+  margin: 0 auto;
+  padding: 2em;
+  width: max-content;
+  text-align: center;
+  border: 0.2em dashed var(--fg);
+  border-radius: 1em;
+}
+
+/* about - stats */
+.msc-vendor-otis .stats {
+  padding: 8em 2em;
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+  background-color: var(--color-brand);
+  color: var(--text-inverse);
+}
+
+.msc-vendor-otis .stats .stats-row {
+  display: flex;
+  gap: 2em;
+}
+
+.msc-vendor-otis .stats .stats-header {
+  flex: 1;
+}
+
+.msc-vendor-otis .stats .stats-item-1 {
+  flex: 1;
+  background-color: var(--color-brand-2);
+  color: var(--text-inverse);
+  border: 1px solid rgb(var(--color-border-rgb) / 0.28);
+}
+
+.msc-vendor-otis .stats .stats-item-2 {
+  flex: 3;
+  background-color: var(--accent3);
+  color: var(--color-brand);
+}
+
+.msc-vendor-otis .stats .stats-item-3 {
+  flex: 2;
+  background-color: var(--surface-page);
+  color: var(--color-brand);
+}
+
+.msc-vendor-otis .stats .stats-item-1,
+.msc-vendor-otis .stats .stats-item-2,
+.msc-vendor-otis .stats .stats-item-3 {
+  aspect-ratio: 16/7;
+  padding: 2em;
+  border-radius: 1em;
+}
+
+.msc-vendor-otis .stats .stats-col {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.msc-offerings-shell {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  padding: 8em 2em;
+  background-color: var(--color-brand);
+  color: var(--text-inverse);
+}
+
+.msc-offerings-shell__intro,
+.msc-offerings-shell__content {
+  flex: 1 1 0;
+}
+
+.msc-offerings-shell__content,
+.msc-offerings-shell__content .msc-vendor-otis,
+.msc-offerings-shell__content .msc-vendor-otis .services {
+  background-color: transparent;
+}
+
+.msc-offerings-shell__intro {
+  position: sticky;
+  top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding-right: 2rem;
+}
+
+.msc-offerings-shell__eyebrow {
+  font-family: "formula-narrow";
+  font-size: 0.9rem;
+  text-transform: uppercase;
+}
+
+.msc-offerings-shell__title {
+  max-width: 12ch;
+}
+
+.msc-offerings-shell__copy {
+  max-width: 32rem;
+}
+
+.msc-vendor-otis .services .service-card {
+  position: relative;
+  min-height: 300px;
+}
+
+.msc-vendor-otis .services .service-card-inner {
+  position: relative;
+  width: 100%;
+  min-height: 300px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 2em;
+  display: flex;
+  gap: 4em;
+  border-radius: 2em;
+}
+
+.msc-vendor-otis .services .service-card-content {
+  flex: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
+
+.msc-vendor-otis .services .service-card-img {
+  flex: 1;
+  aspect-ratio: 4/5;
+  border-radius: 2em;
+  overflow: hidden;
+}
+
+.msc-vendor-otis .services .service-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.msc-vendor-otis .services #service-card-1 .service-card-inner {
+  background-color: var(--color-brand-2);
+  color: var(--text-inverse);
+  border: 1px solid rgb(var(--color-border-rgb) / 0.28);
+}
+
+.msc-vendor-otis .services #service-card-2 .service-card-inner {
+  background-color: var(--accent2);
+  color: var(--color-brand);
+}
+
+.msc-vendor-otis .services #service-card-3 .service-card-inner {
+  background-color: var(--accent3);
+  color: var(--color-brand);
+}
+
+.msc-vendor-otis .services #service-card-4 .service-card-inner {
+  background-color: var(--surface-page);
+  color: var(--color-brand);
+}
+
+@media (max-width: 1000px) {
+  .msc-vendor-otis .about-hero {
+    padding: 8em 2em 4em 2em;
+  }
+
+  .msc-vendor-otis .about-hero .about-hero-header h1 {
+    font-size: 4rem;
+  }
+
+  .msc-vendor-otis .about-hero .about-hero-bio {
+    width: 100%;
+  }
+
+  .msc-vendor-otis .about-hero .about-hero-portrait {
+    width: 25%;
+    top: 50%;
+    transform: translate(-50%, -50%) rotate(0deg);
+  }
+
+  .msc-vendor-otis .about-hero .about-hero-portrait img {
+    position: absolute;
+    height: 110%;
+  }
+
+  .msc-vendor-otis .about-copy .about-copy-content {
+    width: 100%;
+  }
+
+  .msc-vendor-otis .about-copy .about-copy-content h3 {
+    font-size: 1.5rem;
+  }
+
+  .msc-vendor-otis .about-copy .tag {
+    display: none;
+  }
+
+  .msc-vendor-otis .skills .skills-copy {
+    padding: 0;
+    width: 100%;
+    text-align: center;
+    border: none;
+    border-radius: 0;
+  }
+
+  .msc-vendor-otis .stats .stats-row {
+    flex-direction: column;
+  }
+
+  .msc-vendor-otis .stats .stats-col {
+    width: 100%;
+    text-align: center;
+    gap: 4em;
+  }
+
+  .msc-vendor-otis .stats .stats-header {
+    gap: 2em;
+    margin-bottom: 2em;
+  }
+
+  .msc-offerings-shell {
+    flex-direction: column;
+    padding: 6em 1em;
+  }
+
+  .msc-offerings-shell__intro {
+    position: relative;
+    top: auto;
+    padding-right: 0;
+  }
+
+  .msc-offerings-shell__title,
+  .msc-offerings-shell__copy {
+    max-width: none;
+  }
+
+  .msc-vendor-otis .services .service-card-inner {
+    width: calc(100vw - 3rem);
+    min-height: 0;
+    padding: 1.25em;
+    flex-direction: column;
+    gap: 1.25em;
+  }
+
+  .msc-vendor-otis .services {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    width: 100%;
+  }
+
+  .msc-vendor-otis .services .service-card {
+    min-height: 0;
+    width: 100%;
+  }
+
+  .msc-vendor-otis .services .service-card-content,
+  .msc-vendor-otis .services .service-card-img {
+    flex: none;
+  }
+
+  .msc-vendor-otis .services .service-card-img {
+    width: 100%;
+  }
+}
+
+.msc-vendor-otis .stats {
+  background: var(--electric-mist);
+  color: var(--color-brand);
+}
+
+.msc-vendor-otis .stats .stats-col {
+  border-color: rgb(var(--electric-blue-rgb) / 0.22);
+}
+
+.msc-vendor-otis .services {
+  background: transparent;
+}
+
+.msc-vendor-otis .services .service-card-inner {
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.18);
+  box-shadow: 0 28px 70px rgb(var(--electric-navy-rgb) / 0.28);
+}
+
+.msc-vendor-otis .services #service-card-1 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-cyan-rgb) / 0.16), transparent 42%),
+    var(--electric-navy);
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-2 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-ice-rgb) / 0.16), transparent 48%),
+    var(--electric-blue);
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-3 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-blue-rgb) / 0.42), transparent 54%),
+    #060914;
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services #service-card-4 .service-card-inner {
+  background:
+    linear-gradient(135deg, rgb(var(--electric-cyan-rgb) / 0.28), transparent 48%),
+    #102b5f;
+  color: var(--electric-ice);
+}
+
+.msc-vendor-otis .services .service-card-content {
+  color: inherit;
+}
+
+.msc-vendor-otis .services .service-card-img {
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+}
+
+.msc-vendor-otis .services .service-card-img img {
+  filter: saturate(1.15) contrast(1.06);
+  opacity: 0.92;
+}
+
+.msc-offerings-shell {
+  background:
+    radial-gradient(circle at 8% 18%, rgb(var(--electric-cyan-rgb) / 0.22), transparent 22rem),
+    linear-gradient(135deg, var(--electric-navy), var(--color-brand) 52%, #1238d8);
+  color: var(--electric-ice);
+}
+
+.msc-offerings-shell__eyebrow {
+  color: var(--electric-cyan);
+}
+
+.msc-offerings-shell__copy {
+  color: rgb(var(--electric-ice-rgb) / 0.78);
+}
+
+/* --- USER REQUESTED REDESIGN --- */
+.msc-offerings-shell {
+  background: var(--electric-blue) !important;
+  background-image: 
+    linear-gradient(rgb(var(--electric-ice-rgb) / 0.15) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--electric-ice-rgb) / 0.15) 1px, transparent 1px) !important;
+  background-size: 5rem 5rem !important;
+}
+
+.msc-offerings-shell__eyebrow {
+  color: var(--color-accent) !important;
+  font-family: "formula" !important;
+  font-weight: 800 !important;
+  font-size: 0.8rem !important;
+  text-transform: uppercase !important;
+}
+
+.msc-offerings-shell__title {
+  color: var(--electric-ice) !important;
+  font-family: "formula" !important;
+  font-weight: 900 !important;
+  text-transform: uppercase !important;
+  font-style: normal !important;
+  font-size: clamp(2.5rem, 5vw, 4.5rem) !important;
+  line-height: 1 !important;
+  margin-top: 1rem !important;
+  margin-bottom: 1.5rem !important;
+}
+
+.msc-offerings-shell__copy {
+  color: var(--electric-ice) !important;
+  font-family: "supply-mono" !important;
+  font-size: 0.85rem !important;
+  text-transform: uppercase !important;
+  font-weight: 500 !important;
+  line-height: 1.4 !important;
+  max-width: 400px !important;
+}
+
+.msc-vendor-otis .services {
+  gap: 1.5rem !important;
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+.msc-vendor-otis .services .service-card {
+  min-height: auto !important;
+}
+
+.msc-vendor-otis .services .service-card-inner {
+  background: var(--electric-ice) !important;
+  border-radius: 2rem !important;
+  box-shadow: none !important;
+  border: none !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 1.5rem 3rem !important;
+  min-height: auto !important;
+}
+
+.msc-vendor-otis .services #service-card-1 .service-card-inner,
+.msc-vendor-otis .services #service-card-2 .service-card-inner,
+.msc-vendor-otis .services #service-card-3 .service-card-inner,
+.msc-vendor-otis .services #service-card-4 .service-card-inner {
+  background: var(--electric-ice) !important;
+  color: var(--electric-navy) !important;
+}
+
+.msc-vendor-otis .services .service-card-content {
+  flex: 1 !important;
+}
+
+.msc-vendor-otis .services .service-card-inner h1 {
+  color: var(--electric-navy) !important;
+  font-family: "formula" !important;
+  font-weight: 900 !important;
+  font-style: normal !important;
+  font-size: clamp(2rem, 4vw, 3.5rem) !important;
+  max-width: 10ch !important;
+  line-height: 1 !important;
+}
+
+.msc-vendor-otis .services .service-card-img {
+  flex: 0 0 140px !important;
+  height: 180px !important;
+  border-radius: 1rem !important;
+  border: none !important;
+  aspect-ratio: auto !important;
+  overflow: hidden !important;
+}
+
+.msc-vendor-otis .services .service-card-img img {
+  border-radius: 1rem !important;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+@media (max-width: 640px) {
+  .msc-offerings-shell {
+    padding: 4em 1rem 5em !important;
+    gap: 1.5rem !important;
+  }
+
+  .msc-offerings-shell__intro {
+    gap: 0.75rem !important;
+    padding-right: 0 !important;
+  }
+
+  .msc-offerings-shell__title {
+    font-size: clamp(2rem, 10vw, 3rem) !important;
+    margin-top: 0.5rem !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .msc-offerings-shell__copy {
+    font-size: 0.78rem !important;
+    max-width: 100% !important;
+  }
+
+  .msc-vendor-otis .services .service-card-inner {
+    padding: 1.25rem 1.5rem !important;
+    gap: 1rem !important;
+    border-radius: 1.25rem !important;
+    flex-direction: row !important;
+    align-items: center !important;
+  }
+
+  .msc-vendor-otis .services .service-card-img {
+    flex: 0 0 100px !important;
+    height: 130px !important;
+    border-radius: 0.75rem !important;
+  }
+
+  .msc-vendor-otis .services .service-card-inner h1 {
+    font-size: clamp(1.6rem, 7vw, 2.4rem) !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .msc-offerings-shell {
+    padding: 3.5em 0.9rem 4em !important;
+  }
+
+  .msc-vendor-otis .services .service-card-inner {
+    padding: 1rem 1.25rem !important;
+    border-radius: 1rem !important;
+  }
+
+  .msc-vendor-otis .services .service-card-img {
+    flex: 0 0 85px !important;
+    height: 110px !important;
+  }
+
+  .msc-vendor-otis .services .service-card-inner h1 {
+    font-size: clamp(1.4rem, 7vw, 2rem) !important;
+  }
+}
+
+@media (max-width: 375px) {
+  .msc-offerings-shell {
+    padding: 3em 0.75rem 3.5em !important;
+  }
+
+  .msc-vendor-otis .services .service-card-inner {
+    padding: 0.9rem 1rem !important;
+  }
+
+  .msc-vendor-otis .services .service-card-img {
+    flex: 0 0 75px !important;
+    height: 95px !important;
+  }
+
+  .msc-vendor-otis .services .service-card-inner h1 {
+    font-size: clamp(1.25rem, 7vw, 1.75rem) !important;
+  }
+
+  .msc-offerings-shell__title {
+    font-size: clamp(1.75rem, 10vw, 2.5rem) !important;
+  }
+}

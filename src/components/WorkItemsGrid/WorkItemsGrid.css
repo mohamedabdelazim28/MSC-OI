@@ -1,0 +1,660 @@
+.folders-stage {
+  width: 100%;
+}
+
+.folders-stage--sticky {
+  min-height: 92svh;
+}
+
+.folders {
+  position: relative;
+  width: 100%;
+  min-height: 92svh;
+  background:
+    radial-gradient(circle at 15% 12%, rgb(var(--electric-cyan-rgb) / 0.18), transparent 24rem),
+    linear-gradient(180deg, var(--electric-sky), var(--electric-mist));
+  color: var(--color-brand);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  padding-bottom: 0;
+}
+
+.folders::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgb(var(--electric-blue-rgb) / 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--electric-blue-rgb) / 0.08) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+}
+
+.folders .folders-copy {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: clamp(14rem, 32vh, 18rem);
+  left: 0;
+  z-index: 4;
+  width: min(calc(100% - 4rem), 72rem);
+  margin-inline: auto;
+  transform: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  text-align: center;
+  pointer-events: none;
+}
+
+.folders .folders-copy .sm {
+  color: var(--electric-blue);
+  font-family: "Geist Mono";
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14rem;
+  text-transform: uppercase;
+}
+
+.folders .folders-copy h2 {
+  font-size: clamp(4.75rem, 8.25vw, 8.5rem);
+  line-height: 0.88;
+  color: var(--color-brand);
+  text-wrap: balance;
+}
+
+.folders .folders-copy > span {
+  max-width: 46rem;
+  color: var(--color-brand);
+  font-family: "PP Neue Montreal";
+  font-size: 1.5rem;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.folders .row {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  padding-inline: 2rem;
+}
+
+.folders .row[data-row="1"] {
+  bottom: -9.25rem;
+}
+
+.folders .row[data-row="2"] {
+  bottom: -4.65rem;
+}
+
+.folders .row[data-row="3"] {
+  bottom: 0;
+}
+
+.folders .row[data-row="2"] a:nth-child(1) {
+  flex: 2;
+}
+
+.folders .row[data-row="2"] a:nth-child(2) {
+  flex: 3;
+}
+
+.folders a {
+  display: inline-block;
+  width: 100%;
+  min-width: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.folders .folder {
+  position: relative;
+  flex: 1;
+  height: clamp(185px, 18vw, 215px);
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.folders .folder-preview {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  width: min(27rem, 82%);
+  height: 100%;
+  pointer-events: none;
+}
+
+.folders .folder-preview-img {
+  position: absolute;
+  top: 50%;
+  width: 10.75rem;
+  height: 10.75rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(20%) rotate(0deg);
+  transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1), opacity 180ms ease;
+}
+
+.folders .folder-preview-img:nth-child(1) {
+  left: 18%;
+  transform-origin: top left;
+}
+
+.folders .folder-preview-img:nth-child(2) {
+  left: 48%;
+  transform-origin: center;
+}
+
+.folders .folder-preview-img:nth-child(3) {
+  left: 78%;
+  transform-origin: top right;
+}
+
+.folders .folder:hover .folder-preview-img:nth-child(1),
+.folders .folder.is-active .folder-preview-img:nth-child(1) {
+  opacity: 1;
+  transform: translateY(-100%) rotate(-14deg);
+}
+
+.folders .folder:hover .folder-preview-img:nth-child(2),
+.folders .folder.is-active .folder-preview-img:nth-child(2) {
+  opacity: 1;
+  transform: translateY(-108%) rotate(4deg);
+}
+
+.folders .folder:hover .folder-preview-img:nth-child(3),
+.folders .folder.is-active .folder-preview-img:nth-child(3) {
+  opacity: 1;
+  transform: translateY(-100%) rotate(14deg);
+}
+
+.folders .folder-preview-tool {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.9rem;
+  background:
+    linear-gradient(145deg, rgb(var(--color-accent-rgb) / 0.96), rgb(var(--color-accent-rgb) / 0.82));
+  border: 2px solid var(--electric-navy);
+  box-shadow: 0 24px 0 rgb(var(--electric-navy-rgb) / 0.92);
+  color: var(--electric-navy);
+}
+
+.folders .folder-preview-img:nth-child(2).folder-preview-tool {
+  background:
+    linear-gradient(145deg, var(--electric-blue), var(--color-brand-2));
+  border-color: var(--color-accent);
+  box-shadow: 0 24px 0 rgb(var(--color-accent-rgb) / 0.88);
+  color: var(--color-accent);
+}
+
+.folders .folder-preview-img:nth-child(3).folder-preview-tool {
+  background:
+    linear-gradient(145deg, var(--electric-navy), var(--color-brand));
+  border-color: var(--color-accent);
+  box-shadow: 0 24px 0 rgb(var(--color-accent-rgb) / 0.82);
+  color: var(--color-accent);
+}
+
+.folders .folder-preview-tool svg {
+  width: 3.65rem;
+  height: 3.65rem;
+  color: currentColor;
+  filter: drop-shadow(0 0.35rem 0 rgb(var(--electric-navy-rgb) / 0.18));
+}
+
+.folders .folder-preview-tool span {
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+  color: currentColor;
+}
+
+.folders .folder-wrapper {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  will-change: transform;
+}
+
+.folders .folder-index {
+  position: relative;
+  width: 40%;
+  padding: 1rem;
+  border-top-left-radius: 0.75rem;
+}
+
+.folders .folder-index::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 99%;
+  height: calc(100% + 1px);
+  aspect-ratio: 1;
+  clip-path: polygon(0 0, 25% 0, 100% 100%, 0% 100%);
+}
+
+.folders .folder-index p {
+  color: inherit;
+  text-transform: uppercase;
+  font-family: "Geist Mono";
+  font-size: 0.8rem;
+  font-weight: 600;
+  transition: color 250ms ease;
+  line-height: 1;
+}
+
+.folders .folder-name {
+  width: 100%;
+  min-height: 0;
+  display: flex;
+  align-items: flex-start;
+  padding: 0 0.25rem 0 2rem;
+  border-top-right-radius: 0.75rem;
+  margin-top: -1px;
+  border-top: 1px solid transparent;
+}
+
+.folders .folder-name h1 {
+  color: inherit;
+  max-width: 100%;
+  font-size: clamp(1.9rem, 3vw, 3rem);
+  transition: color 250ms ease;
+  line-height: 1;
+  letter-spacing: -0.05rem;
+  text-wrap: balance;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+
+.folders .folder-index,
+.folders .folder-index::after,
+.folders .folder-name {
+  transition: background-color 250ms ease, color 250ms ease;
+}
+
+.folders .folder.variant-1 .folder-index,
+.folders .folder.variant-1 .folder-index::after,
+.folders .folder.variant-1 .folder-name {
+  background-color: var(--variant-1);
+  color: var(--electric-ice);
+}
+
+.folders .folder.variant-2 .folder-index,
+.folders .folder.variant-2 .folder-index::after,
+.folders .folder.variant-2 .folder-name {
+  background-color: var(--variant-2);
+  color: var(--electric-ice);
+}
+
+.folders .folder.variant-3 .folder-index,
+.folders .folder.variant-3 .folder-index::after,
+.folders .folder.variant-3 .folder-name {
+  background-color: var(--color-accent);
+  color: var(--electric-navy);
+}
+
+.folders .folder.disabled .folder-index,
+.folders .folder.disabled .folder-index::after,
+.folders .folder.disabled .folder-name {
+  background-color: var(--disabled-folder-bg);
+}
+
+.folders .folder.disabled p,
+.folders .folder.disabled h1 {
+  color: var(--disabled-folder-fg);
+}
+
+@media (max-width: 1000px) {
+  .folders {
+    padding-bottom: 0;
+  }
+
+  .folders .folders-copy {
+    bottom: clamp(12.5rem, 30vh, 15rem);
+    width: min(calc(100% - 2rem), 60rem);
+  }
+
+  .folders .row {
+    padding-inline: 1rem;
+  }
+
+  .folders .folder {
+    height: 170px;
+  }
+
+  .folders .folder-name h1 {
+    font-size: 2.15rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .folders-stage--sticky {
+    min-height: auto;
+  }
+
+  .folders {
+    min-height: auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    align-content: start;
+    gap: 1.5rem;
+    padding: 4.25rem 1rem 3rem;
+    background:
+      radial-gradient(circle at 12% 8%, rgb(var(--color-accent-rgb) / 0.28), transparent 13rem),
+      radial-gradient(circle at 88% 26%, rgb(var(--electric-cyan-rgb) / 0.22), transparent 15rem),
+      linear-gradient(180deg, var(--electric-navy), var(--electric-blue) 58%, var(--electric-sky));
+    color: var(--electric-ice);
+  }
+
+  .folders .folders-copy {
+    position: relative;
+    top: auto;
+    right: auto;
+    bottom: auto;
+    left: auto;
+    grid-column: 1 / -1;
+    width: 100%;
+    transform: none;
+    margin-bottom: 0.85rem;
+    margin-inline: 0;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 0.5rem;
+    text-align: center;
+    pointer-events: auto;
+  }
+
+  .folders .folders-copy .sm {
+    color: var(--color-accent);
+    font-size: 0.68rem;
+    letter-spacing: 0.18rem;
+  }
+
+  .folders .folders-copy h2 {
+    max-width: 10ch;
+    font-size: clamp(3.35rem, 15vw, 5.5rem);
+    line-height: 0.82;
+    color: var(--electric-ice);
+  }
+
+  .folders .folders-copy > span {
+    max-width: 22rem;
+    color: rgb(var(--electric-ice-rgb) / 0.78);
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+
+  .folders .row {
+    display: contents;
+    padding: 0;
+    bottom: auto !important;
+  }
+
+  .folders .row a,
+  .folders .row[data-row="2"] a:nth-child(1),
+  .folders .row[data-row="2"] a:nth-child(2) {
+    display: block;
+    flex: none;
+    animation: mobileFolderRise 680ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .folders .row[data-row="1"] a:nth-child(1) {
+    animation-delay: 40ms;
+  }
+
+  .folders .row[data-row="1"] a:nth-child(2) {
+    animation-delay: 120ms;
+  }
+
+  .folders .row[data-row="2"] a:nth-child(1) {
+    animation-delay: 200ms;
+  }
+
+  .folders .row[data-row="2"] a:nth-child(2) {
+    animation-delay: 280ms;
+  }
+
+  .folders .row[data-row="3"] a:nth-child(1) {
+    animation-delay: 360ms;
+  }
+
+  .folders .row[data-row="3"] a:nth-child(2) {
+    animation-delay: 440ms;
+  }
+
+  .folders .folder {
+    height: 11.5rem;
+    min-width: 0;
+    border-radius: 0.9rem;
+    overflow: hidden;
+    isolation: isolate;
+    box-shadow: 0 1rem 0 rgb(var(--electric-navy-rgb) / 0.42);
+    transform: translateZ(0);
+  }
+
+  .folders .folder::before,
+  .folders .folder::after {
+    content: "";
+    position: absolute;
+    inset: 0.45rem;
+    z-index: 0;
+    border-radius: 0.9rem;
+    pointer-events: none;
+  }
+
+  .folders .folder::before {
+    transform: translate(0.42rem, 0.42rem) rotate(2deg);
+    background: rgb(var(--electric-ice-rgb) / 0.16);
+  }
+
+  .folders .folder::after {
+    transform: translate(0.78rem, 0.78rem) rotate(-2deg);
+    border: 1px solid rgb(var(--electric-ice-rgb) / 0.18);
+  }
+
+  /* Removed varying heights for a uniform grid */
+
+  .folders .folder-preview {
+    display: none;
+  }
+
+  .folders .folder-wrapper {
+    z-index: 2;
+    height: 100%;
+    display: block;
+  }
+
+  .folders .folder-index {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    z-index: 3;
+    width: auto;
+    padding: 0.38rem 0.5rem;
+    border-radius: 999px;
+    background-color: rgb(var(--electric-ice-rgb) / 0.13) !important;
+    border: 1px solid rgb(var(--electric-ice-rgb) / 0.18);
+  }
+
+  .folders .folder-index::after {
+    display: none;
+  }
+
+  .folders .folder-index p {
+    font-size: 0.72rem;
+  }
+
+  .folders .folder-name {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    padding: 3rem 0.75rem 1rem;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.4rem;
+    text-align: left;
+    border-radius: 0.9rem;
+    margin-top: 0;
+    border-top: 0;
+  }
+
+  .folders .folder-name h1 {
+    width: 100%;
+    font-size: clamp(1.25rem, 6.8vw, 2.05rem);
+    line-height: 0.88;
+    overflow-wrap: normal;
+    word-break: normal;
+    hyphens: none;
+  }
+
+
+  .folders .folder.variant-1 .folder-index,
+  .folders .folder.variant-1 .folder-name {
+    background-color: var(--electric-navy);
+  }
+
+  .folders .folder.variant-2 .folder-index,
+  .folders .folder.variant-2 .folder-name {
+    background-color: var(--electric-blue);
+  }
+
+  .folders .folder.variant-3 .folder-index,
+  .folders .folder.variant-3 .folder-name {
+    background-color: var(--color-accent);
+  }
+
+  .folders .row[data-row="1"] a:nth-child(1) .folder {
+    transform: rotate(-2deg);
+  }
+
+  .folders .row[data-row="1"] a:nth-child(2) .folder {
+    transform: rotate(2.2deg);
+  }
+
+  .folders .row[data-row="2"] a:nth-child(1) .folder {
+    transform: rotate(1.1deg);
+  }
+
+  .folders .row[data-row="2"] a:nth-child(2) .folder {
+    transform: rotate(-1.8deg);
+  }
+
+  .folders .row[data-row="3"] a:nth-child(1) .folder {
+    transform: rotate(-1.2deg);
+  }
+
+  .folders .row[data-row="3"] a:nth-child(2) .folder {
+    transform: rotate(1.7deg);
+  }
+}
+
+@media (max-width: 430px) {
+  .folders {
+    gap: 1.25rem;
+    padding: 4rem 1rem 2.5rem;
+  }
+
+  .folders .folders-copy {
+    margin-bottom: 0.6rem;
+  }
+
+  .folders .folders-copy h2 {
+    font-size: clamp(3rem, 16vw, 4rem);
+  }
+
+  .folders .folders-copy > span {
+    font-size: 0.9rem;
+  }
+
+  .folders .folder {
+    height: 10.75rem;
+  }
+
+  .folders .folder-index {
+    padding: 0.34rem 0.46rem;
+  }
+
+  .folders .folder-name {
+    padding: 2.75rem 0.65rem 0.85rem;
+  }
+
+  .folders .folder-name h1 {
+    font-size: clamp(1.05rem, 6.5vw, 1.5rem);
+  }
+}
+
+@media (max-width: 375px) {
+  .folders {
+    gap: 1rem;
+    padding: 3.75rem 0.85rem 2rem;
+  }
+
+  .folders .folders-copy h2 {
+    font-size: clamp(2.75rem, 16vw, 3.5rem);
+  }
+
+  .folders .folders-copy > span {
+    font-size: 0.82rem;
+    max-width: 100%;
+  }
+
+  .folders .folder {
+    height: 9.75rem;
+  }
+
+  .folders .folder-name h1 {
+    font-size: clamp(0.95rem, 6.2vw, 1.35rem);
+  }
+
+  .folders .folder-index p {
+    font-size: 0.65rem;
+  }
+}
+
+@keyframes mobileFolderRise {
+  from {
+    opacity: 0;
+    transform: translateY(1.65rem) rotate(-2deg);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@keyframes mobileToolPulse {
+
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-0.2rem);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .folders .row a {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "meta": {
+    "title": "MSC OI | Microsoft Student Clubs OI",
+    "description": "Learn software, compete in technical challenges, and grow through the Microsoft Student Clubs OI platform."
+  },
+  "nav": {
+    "home": "Home",
+    "courses": "Courses",
+    "game": "Game",
+    "dashboard": "Dashboard",
+    "auth": "Login / Register"
+  },
+  "landing": {
+    "hero": "Microsoft Student Clubs OI",
+    "subtitle": "A learning platform for students who want structured courses, gamified practice, and a clear path from first lecture to competitive mastery.",
+    "cta": "Start learning",
+    "aboutTitle": "Built for learning and friendly competition",
+    "aboutCopy": "MSC OI combines course progress, track-based challenges, leaderboards, and events into one scalable student experience."
+  }
+}

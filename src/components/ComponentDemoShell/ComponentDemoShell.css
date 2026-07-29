@@ -1,0 +1,5 @@
+.component-demo-shell { min-height: 100svh; padding-top: 8rem; }
+.component-demo-heading { padding: 0 1.5rem 3rem; }
+.component-demo-heading h1 { margin: 0.5rem 0; }
+.component-demo-heading p { max-width: 48rem; }
+.component-demo-body { position: relative; }

@@ -1,0 +1,1350 @@
+.course-detail-shell {
+  background:
+    radial-gradient(circle at 18% 10%, rgb(var(--electric-cyan-rgb) / 0.22), transparent 24rem),
+    linear-gradient(180deg, var(--electric-sky), var(--electric-mist));
+}
+
+.course-detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr);
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: start;
+}
+
+.course-detail-meta,
+.course-detail-chip-grid,
+.course-detail-actions,
+.course-detail-outcomes div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+}
+
+.course-detail-meta {
+  margin-top: 1.5rem;
+}
+
+.course-detail-meta span,
+.course-detail-chip-grid span,
+.course-detail-outcomes span {
+  border-radius: 999px;
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+
+.course-detail-meta span {
+  padding: 0.55rem 0.7rem;
+  background: rgb(var(--electric-blue-rgb) / 0.1);
+  color: var(--color-brand);
+  border: 1px solid var(--border-soft);
+}
+
+.course-detail-actions {
+  align-items: center;
+  margin-top: 1.5rem;
+}
+
+.course-detail-chip-grid {
+  margin-top: 2rem;
+}
+
+.course-detail-chip-grid span {
+  padding: 0.45rem 0.65rem;
+  border: 1px solid rgb(var(--electric-blue-rgb) / 0.24);
+  color: var(--electric-blue);
+}
+
+.course-detail-outcomes {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  border: 1px solid rgb(var(--electric-blue-rgb) / 0.16);
+  border-radius: var(--radius-md);
+  background: var(--electric-mist);
+  box-shadow: var(--shadow-card);
+}
+
+.course-detail-outcomes div {
+  margin-top: 1rem;
+}
+
+.course-detail-outcomes span {
+  padding: 0.6rem 0.75rem;
+  background: var(--color-accent);
+  color: var(--color-brand);
+  font-weight: 700;
+}
+
+.course-chapters {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.course-chapter-card h3 {
+  font-size: clamp(2.4rem, 5vw, 4.6rem);
+  max-width: 18ch;
+  margin-top: var(--space-2);
+  line-height: 0.98;
+}
+
+.course-chapter-card {
+  border-color: var(--border-soft);
+}
+
+.course-lesson-row {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  transition: transform 180ms ease, border-color 180ms ease, background 180ms ease;
+}
+
+.course-lesson-row > div {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+}
+
+.course-lesson-row > div > p:first-child {
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.course-lesson-row:hover {
+  transform: translateX(0.35rem);
+  border-color: var(--electric-blue);
+  background: rgb(var(--electric-blue-rgb) / 0.08);
+}
+
+[dir="rtl"] .course-lesson-row:hover {
+  transform: translateX(-0.35rem);
+}
+
+.course-detail-shell .app-header > p.lg {
+  max-width: 44rem;
+  line-height: 1.4;
+}
+
+.course-detail-meta,
+.course-detail-chip-grid {
+  line-height: 1.3;
+}
+
+.course-detail-actions a {
+  min-height: var(--touch-target);
+}
+
+@media (max-width: 1000px) {
+  .course-detail-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .course-detail-shell .app-header {
+    margin-bottom: 1rem;
+  }
+
+  .course-detail-meta,
+  .course-detail-chip-grid {
+    gap: 0.5rem;
+  }
+
+  .course-detail-meta span,
+  .course-detail-chip-grid span,
+  .course-detail-outcomes span {
+    font-size: 0.76rem;
+    line-height: 1.25;
+  }
+
+  .course-lesson-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .course-lesson-row .badge {
+    min-height: 2rem;
+    align-items: center;
+  }
+}
+
+/* Structured course brief and learning path. */
+.course-detail-shell {
+  --detail-gutter: clamp(1rem, 4vw, 1.5rem);
+}
+
+.course-detail-layout {
+  grid-template-columns: minmax(20rem, 0.78fr) minmax(0, 1.22fr);
+  gap: clamp(3rem, 7vw, 7rem);
+}
+
+.course-detail-summary {
+  display: grid;
+  gap: clamp(1.5rem, 3vw, 2.5rem);
+  min-width: 0;
+}
+
+.course-detail-index,
+.course-progress-summary__value span,
+.course-detail-meta dt,
+.course-learning-path-header > span,
+.course-chapter-header > span,
+.course-chapter-header small,
+.course-lesson-index,
+.course-detail-outcomes li > span {
+  font-family: "Geist Mono";
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06rem;
+  text-transform: uppercase;
+}
+
+.course-detail-index {
+  display: block;
+  margin-bottom: 1rem;
+  color: var(--electric-blue);
+}
+
+.course-detail-intro h1 {
+  max-width: 9ch;
+  margin-inline-start: -0.04em;
+  font-size: clamp(4.5rem, 7vw, 7.5rem);
+  line-height: 0.84;
+  text-align: start;
+}
+
+.course-progress-summary {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  min-width: 0;
+  width: 100%;
+  padding: 1.25rem;
+  border-block-start: 4px solid var(--color-accent);
+  background: var(--electric-navy);
+  color: var(--electric-ice);
+}
+
+.course-progress-summary__value {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.course-progress-summary__value strong {
+  font-family: "Big Shoulders Display";
+  font-size: clamp(4rem, 8vw, 7rem);
+  line-height: 0.75;
+  color: var(--color-accent);
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.course-progress-summary__value span {
+  color: rgb(var(--electric-ice-rgb) / 0.64);
+}
+
+.course-progress-summary .progress-track {
+  background: rgb(var(--electric-ice-rgb) / 0.18);
+}
+
+.course-progress-summary .course-detail-actions {
+  margin: 0;
+  padding-block-start: 0.5rem;
+  border-block-start: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+}
+
+.course-progress-summary .course-detail-actions .button--cta {
+  --button-fg: var(--color-accent);
+}
+
+.course-progress-summary .course-detail-actions .button--secondary {
+  --button-fg: var(--electric-cyan);
+}
+
+.course-detail-description {
+  max-width: 58ch;
+  margin: 0;
+  color: rgb(var(--color-brand-rgb) / 0.74);
+  line-height: 1.45;
+  text-align: start;
+}
+
+.course-detail-meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  margin: 0;
+  background: var(--border-medium);
+  border: 1px solid var(--border-medium);
+}
+
+.course-detail-meta > div {
+  display: grid;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 0.9rem;
+  background: var(--electric-mist);
+}
+
+.course-detail-meta dt {
+  color: var(--electric-blue);
+}
+
+.course-detail-meta dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-family: "PP Neue Montreal";
+  font-size: 1rem;
+}
+
+.course-detail-chip-grid {
+  margin: 0;
+  padding-block: 1rem;
+  border-block: 1px solid var(--border-medium);
+}
+
+.course-detail-chip-grid span {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.course-detail-chip-grid span::before {
+  content: "#";
+}
+
+.course-detail-outcomes {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.course-detail-outcomes ol {
+  display: grid;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.course-detail-outcomes li {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  gap: 0.75rem;
+  padding-block: 0.9rem;
+  border-block-start: 1px solid var(--border-medium);
+  line-height: 1.35;
+}
+
+.course-detail-outcomes li > span {
+  color: var(--electric-blue);
+}
+
+.course-learning-path-header {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: end;
+  padding-block-end: 1.5rem;
+  border-block-end: 2px solid var(--electric-navy);
+}
+
+.course-learning-path-header > span {
+  align-self: start;
+  padding-block-start: 0.4rem;
+  color: var(--electric-blue);
+  writing-mode: vertical-rl;
+}
+
+.course-learning-path-header h2 {
+  max-width: 9ch;
+  font-size: clamp(3.5rem, 6vw, 6rem);
+  line-height: 0.85;
+  text-align: start;
+}
+
+.course-learning-path-header > p {
+  max-width: 9rem;
+  color: rgb(var(--color-brand-rgb) / 0.64);
+  font-family: "Geist Mono";
+  font-size: 0.7rem;
+  line-height: 1.4;
+  text-align: end;
+  text-transform: uppercase;
+}
+
+.course-chapters {
+  gap: 3rem;
+}
+
+.course-chapter-card {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.course-chapter-header {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: start;
+  padding-block: 1.25rem;
+  border-block-start: 1px solid var(--electric-navy);
+}
+
+.course-chapter-header > span {
+  color: var(--electric-blue);
+}
+
+.course-chapter-header h3 {
+  max-width: 14ch;
+  margin: 0.25rem 0 0;
+  font-size: clamp(2.5rem, 4vw, 4rem);
+  text-align: start;
+}
+
+.course-chapter-header small {
+  color: rgb(var(--color-brand-rgb) / 0.6);
+}
+
+.course-lesson-list {
+  display: grid;
+}
+
+.course-lesson-row {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr) auto;
+  gap: 1rem;
+  min-height: 4.75rem;
+  padding: 0.85rem 0;
+  border: 0;
+  border-block-start: 1px solid var(--border-medium);
+  border-radius: 0;
+  background: transparent;
+}
+
+.course-lesson-index {
+  color: var(--electric-blue);
+}
+
+.course-lesson-row .badge {
+  align-self: center;
+  min-height: 2rem;
+  border-radius: 0;
+}
+
+@media (min-width: 1101px) {
+  .course-detail-summary {
+    position: sticky;
+    top: 6.5rem;
+  }
+}
+
+@media (max-width: 1000px) {
+  .course-detail-intro h1 {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 760px) {
+  .course-detail-shell {
+    padding: 5rem 0 0;
+  }
+
+  .course-detail-shell > .container {
+    padding: 0;
+  }
+
+  .course-detail-layout {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+
+  .course-detail-summary {
+    gap: 0;
+  }
+
+  .course-detail-intro,
+  .course-detail-description,
+  .course-detail-meta,
+  .course-detail-chip-grid,
+  .course-detail-outcomes {
+    margin-inline: var(--detail-gutter);
+  }
+
+  .course-detail-intro {
+    padding-block: 1.5rem 2rem;
+  }
+
+  .course-detail-intro h1 {
+    max-width: 100%;
+    font-size: clamp(3.2rem, 15vw, 4.5rem);
+  }
+
+  .course-progress-summary {
+    margin: 0;
+    padding: 1.25rem var(--detail-gutter);
+  }
+
+  .course-progress-summary .course-detail-actions {
+    display: grid;
+    grid-template-columns: 1fr auto;
+  }
+
+  .course-progress-summary .course-detail-actions .button:first-child {
+    justify-content: space-between;
+    width: 100%;
+    min-height: 3rem;
+  }
+
+  .course-detail-description {
+    padding-block: 1.75rem;
+    font-size: 1rem;
+  }
+
+  .course-detail-meta {
+    margin-block-end: 1.5rem;
+  }
+
+  .course-detail-chip-grid {
+    margin-block-end: 1.5rem;
+  }
+
+  .course-detail-outcomes {
+    margin-block-end: 0;
+  }
+
+  .course-chapters {
+    gap: 2.5rem;
+  }
+
+  .course-learning-path-header,
+  .course-chapter-card {
+    margin-inline: var(--detail-gutter);
+  }
+
+  .course-learning-path-header {
+    grid-template-columns: 1.25rem minmax(0, 1fr);
+  }
+
+  .course-learning-path-header > span {
+    writing-mode: horizontal-tb;
+  }
+
+  .course-learning-path-header > p {
+    grid-column: 2;
+    max-width: none;
+    text-align: start;
+  }
+
+  .course-learning-path-header h2 {
+    font-size: clamp(3.25rem, 15vw, 4.5rem);
+  }
+
+  .course-chapter-header {
+    grid-template-columns: 1.75rem minmax(0, 1fr) auto;
+    gap: 0.65rem;
+  }
+
+  .course-chapter-header h3 {
+    font-size: clamp(2.25rem, 11vw, 3.25rem);
+  }
+
+  .course-lesson-row {
+    grid-template-columns: 1.75rem minmax(0, 1fr) auto;
+    gap: 0.65rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .course-chapter-header {
+    grid-template-columns: 1.75rem minmax(0, 1fr);
+  }
+
+  .course-chapter-header small {
+    grid-column: 2;
+  }
+
+  .course-progress-summary .course-detail-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .course-progress-summary .course-detail-actions .button:last-child {
+    justify-self: end;
+  }
+}
+
+@media (max-width: 340px) {
+  .course-detail-shell {
+    --detail-gutter: 0.75rem;
+  }
+
+  .course-detail-intro h1 {
+    font-size: 3rem;
+  }
+
+  .course-progress-summary .course-detail-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .course-progress-summary .course-detail-actions .button:last-child {
+    justify-self: end;
+  }
+
+  .course-detail-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .course-chapter-header {
+    grid-template-columns: 1.5rem minmax(0, 1fr);
+  }
+
+  .course-chapter-header small {
+    grid-column: 2;
+  }
+
+  .course-lesson-row {
+    grid-template-columns: 1.5rem minmax(0, 1fr) auto;
+    gap: 0.5rem;
+  }
+
+  .course-lesson-row .badge {
+    font-size: 0.65rem;
+    padding-inline: 0.45rem;
+  }
+}
+
+/* Lecture route composition. */
+.lecture-shell {
+  --lecture-gutter: clamp(1rem, 4vw, 1.5rem);
+}
+
+.lecture-layout {
+  display: grid;
+  grid-template-columns: minmax(18rem, 0.7fr) minmax(0, 1.3fr);
+  gap: clamp(3rem, 7vw, 7rem);
+  align-items: start;
+}
+
+.lecture-context {
+  display: grid;
+  gap: 1rem;
+}
+
+.lecture-back-link {
+  margin-bottom: 1rem;
+}
+
+.lecture-index,
+.lecture-meta dt,
+.lecture-workspace-header span,
+.lecture-video-frame > div > span,
+.lecture-action-notes > p > span,
+.lecture-checklist span,
+.lecture-quiz-row > span:first-child {
+  font-family: "Geist Mono";
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06rem;
+  text-transform: uppercase;
+}
+
+.lecture-index {
+  color: var(--electric-blue);
+}
+
+.lecture-context h1 {
+  max-width: 9ch;
+  margin-inline-start: -0.04em;
+  font-size: clamp(3.75rem, 6vw, 6.5rem);
+  line-height: 0.84;
+  text-align: start;
+}
+
+.lecture-context p.lg {
+  max-width: 38ch;
+  margin: 0;
+  color: rgb(var(--color-brand-rgb) / 0.7);
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.lecture-meta {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1px;
+  margin: 1rem 0 0;
+  background: var(--border-medium);
+  border: 1px solid var(--border-medium);
+}
+
+.lecture-meta > div {
+  display: grid;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 0.8rem;
+  background: var(--electric-mist);
+}
+
+.lecture-meta dt {
+  color: var(--electric-blue);
+}
+
+.lecture-meta dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-size: 0.9rem;
+}
+
+.lecture-workspace {
+  min-width: 0;
+  padding-block-start: 1rem;
+  border-block-start: 4px solid var(--electric-blue);
+}
+
+.lecture-workspace--quiz {
+  border-block-start-color: var(--color-violet);
+}
+
+.lecture-workspace--video {
+  border-block-start-color: var(--color-accent);
+}
+
+.lecture-workspace-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block-end: 1rem;
+}
+
+.lecture-workspace-header span {
+  color: var(--electric-blue);
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.lecture-video-frame {
+  display: grid;
+  align-items: end;
+  aspect-ratio: 16 / 10;
+  min-height: 20rem;
+  padding: clamp(1.25rem, 4vw, 3rem);
+  background:
+    linear-gradient(180deg, transparent, rgb(var(--electric-navy-rgb) / 0.78)),
+    var(--electric-blue);
+  color: var(--electric-ice);
+}
+
+.lecture-video-frame > div {
+  max-width: 40rem;
+}
+
+.lecture-video-frame > div > span {
+  color: var(--color-accent);
+}
+
+.lecture-video-frame h3,
+.lecture-article h3,
+.lecture-quiz h3 {
+  max-width: 11ch;
+  margin-block: 0.75rem;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  line-height: 0.86;
+  text-align: start;
+}
+
+.lecture-video-frame p {
+  max-width: 42ch;
+  color: rgb(var(--electric-ice-rgb) / 0.76);
+}
+
+.lecture-action-notes,
+.lecture-checklist,
+.lecture-quiz {
+  display: grid;
+}
+
+.lecture-action-notes > p,
+.lecture-checklist > p,
+.lecture-quiz-row {
+  display: grid;
+  grid-template-columns: 2rem auto minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+  margin: 0;
+  padding-block: 1rem;
+  border-block-start: 1px solid var(--border-medium);
+  line-height: 1.4;
+}
+
+.lecture-action-notes > p > span,
+.lecture-checklist span,
+.lecture-quiz-row > span:first-child {
+  color: var(--electric-blue);
+}
+
+.lecture-article,
+.lecture-quiz {
+  max-width: 64rem;
+}
+
+.lecture-article > p {
+  max-width: 62ch;
+  margin-block: 1.5rem 2.5rem;
+  line-height: 1.55;
+}
+
+.lecture-checklist > p {
+  grid-template-columns: 2rem minmax(0, 1fr);
+}
+
+.lecture-quiz-row {
+  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  min-height: 5rem;
+  align-items: center;
+}
+
+.lecture-quiz-row .badge {
+  border-radius: 0;
+}
+
+@media (min-width: 1101px) {
+  .lecture-context {
+    position: sticky;
+    top: 6.5rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .lecture-shell {
+    padding: 5rem 0 0;
+  }
+
+  .lecture-shell > .container {
+    padding: 0;
+  }
+
+  .lecture-layout {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .lecture-context {
+    padding: 1.25rem var(--lecture-gutter) 0;
+  }
+
+  .lecture-context h1 {
+    max-width: 9.5ch;
+    font-size: clamp(3.1rem, 15vw, 4.4rem);
+  }
+
+  .lecture-meta {
+    grid-template-columns: 1fr;
+  }
+
+  .lecture-workspace {
+    padding: 1rem var(--lecture-gutter) 0;
+  }
+
+  .lecture-video-frame {
+    min-height: 19rem;
+    margin-inline: -1rem;
+    padding-inline: var(--lecture-gutter);
+  }
+
+  .lecture-video-frame h3,
+  .lecture-article h3,
+  .lecture-quiz h3 {
+    font-size: clamp(3rem, 14vw, 4.25rem);
+  }
+
+  .lecture-action-notes > p {
+    grid-template-columns: 1.5rem auto minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 340px) {
+  .lecture-shell {
+    --lecture-gutter: 0.75rem;
+  }
+
+  .lecture-context h1 {
+    font-size: 2.9rem;
+  }
+
+  .lecture-video-frame {
+    margin-inline: -0.75rem;
+  }
+
+  .lecture-quiz-row {
+    grid-template-columns: 1.5rem minmax(0, 1fr);
+  }
+
+  .lecture-quiz-row .badge {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
+
+/* Functional learning states layered onto the existing course art direction. */
+.course-lesson-row.is-current {
+  border-block-start-color: var(--electric-blue);
+  background: rgb(var(--electric-blue-rgb) / 0.08);
+}
+
+.course-lesson-row.is-current > div > p:first-child {
+  color: var(--electric-blue);
+}
+
+.lecture-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.lecture-course-progress {
+  display: grid;
+  gap: 0.75rem;
+  margin-block-start: 0.5rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--border-medium);
+}
+
+.lecture-course-progress > div:first-child,
+.lecture-footer-progress {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: rgb(var(--color-brand-rgb) / 0.68);
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+  letter-spacing: 0.04rem;
+  text-transform: uppercase;
+}
+
+.lecture-course-progress strong,
+.lecture-footer-progress strong {
+  color: var(--electric-blue);
+  font-variant-numeric: tabular-nums;
+}
+
+.lecture-video-frame {
+  position: relative;
+  isolation: isolate;
+}
+
+.lecture-video-frame::before {
+  content: "";
+  position: absolute;
+  inset: 1rem;
+  z-index: -1;
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.22);
+  background:
+    linear-gradient(rgb(var(--electric-cyan-rgb) / 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--electric-cyan-rgb) / 0.12) 1px, transparent 1px);
+  background-size: 2rem 2rem;
+}
+
+.lecture-video-frame.is-playing::before {
+  border-color: var(--color-accent);
+}
+
+.lecture-player-controls {
+  display: grid;
+  grid-template-columns: auto minmax(8rem, 1fr) auto;
+  gap: 1rem;
+  align-items: center;
+  padding: 1rem;
+  background: var(--electric-navy);
+  color: var(--electric-ice);
+}
+
+.lecture-player-controls button,
+.lecture-transcript-toggle,
+.lecture-quiz-submit,
+.lecture-footer-actions > button {
+  min-height: var(--touch-target);
+  border: 1px solid currentColor;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04rem;
+  padding: 0.7rem 1rem;
+  text-transform: uppercase;
+}
+
+.lecture-player-controls button {
+  min-width: 6rem;
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--electric-navy);
+}
+
+.lecture-player-controls label,
+.lecture-player-controls input {
+  width: 100%;
+}
+
+.lecture-player-controls input {
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+.lecture-player-controls > span {
+  min-width: 6.75rem;
+  color: rgb(var(--electric-ice-rgb) / 0.72);
+  font-family: "Geist Mono";
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+  text-align: end;
+}
+
+.lecture-objectives {
+  display: grid;
+  grid-template-columns: minmax(8rem, 0.35fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  padding-block: 1.5rem;
+  border-block-end: 1px solid var(--border-medium);
+}
+
+.lecture-objectives ol {
+  display: grid;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.lecture-objectives li {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 0.75rem;
+  padding-block: 0.75rem;
+  border-block-start: 1px solid var(--border-medium);
+  line-height: 1.4;
+}
+
+.lecture-objectives li > span,
+.lecture-article-sections > section > span,
+.lecture-checklist label > span,
+.lecture-quiz-question legend > span {
+  color: var(--electric-blue);
+  font-family: "Geist Mono";
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04rem;
+}
+
+.lecture-transcript-toggle {
+  margin-block: 1rem;
+  color: var(--electric-blue);
+}
+
+.lecture-transcript {
+  display: grid;
+  gap: 1rem;
+  margin-block-end: 1rem;
+  padding: 1.25rem;
+  border-inline-start: 4px solid var(--electric-cyan);
+  background: var(--electric-mist);
+}
+
+.lecture-transcript p {
+  max-width: 68ch;
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+.lecture-article-sections {
+  display: grid;
+  margin-block: 1.5rem 2rem;
+  border-block-end: 1px solid var(--border-medium);
+}
+
+.lecture-article-sections > section {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 1rem;
+  padding-block: 1.25rem;
+  border-block-start: 1px solid var(--border-medium);
+}
+
+.lecture-article-sections h4 {
+  margin-block-end: 0.5rem;
+  color: var(--color-brand);
+  font-size: clamp(1.5rem, 2.5vw, 2.25rem);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.lecture-article-sections p {
+  max-width: 62ch;
+  line-height: 1.55;
+}
+
+.lecture-checklist,
+.lecture-quiz-question {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.lecture-checklist legend {
+  margin-block-end: 0.75rem;
+  color: var(--color-brand);
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06rem;
+  text-transform: uppercase;
+}
+
+.lecture-checklist label {
+  display: grid;
+  grid-template-columns: 1.25rem 2rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+  min-height: var(--touch-target);
+  padding-block: 1rem;
+  border-block-start: 1px solid var(--border-medium);
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.lecture-checklist input,
+.lecture-quiz-options input {
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-block-start: 0.1rem;
+  accent-color: var(--electric-blue);
+}
+
+.lecture-quiz-intro {
+  max-width: 54ch;
+  margin-block: 1rem 2rem;
+  color: rgb(var(--color-brand-rgb) / 0.7);
+  line-height: 1.45;
+}
+
+.lecture-quiz-question {
+  margin-block-end: 2rem;
+}
+
+.lecture-quiz-question legend {
+  width: 100%;
+  padding-block: 1rem;
+  border-block-start: 2px solid var(--electric-navy);
+  color: var(--color-brand);
+  font-family: "PP Neue Montreal";
+  font-size: 1.1rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.lecture-quiz-question legend > span {
+  display: inline-block;
+  width: 2rem;
+  vertical-align: top;
+}
+
+.lecture-quiz-options {
+  display: grid;
+  gap: 1px;
+  background: var(--border-medium);
+  border: 1px solid var(--border-medium);
+}
+
+.lecture-quiz-options label {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: start;
+  min-height: var(--touch-target);
+  padding: 0.9rem;
+  background: var(--electric-mist);
+  cursor: pointer;
+  line-height: 1.4;
+}
+
+.lecture-quiz-options label:has(input:checked) {
+  background: rgb(var(--electric-blue-rgb) / 0.1);
+  color: var(--electric-blue);
+}
+
+.lecture-quiz-feedback {
+  margin-block-start: 0.75rem;
+  padding: 0.85rem 1rem;
+  border-inline-start: 4px solid var(--electric-blue);
+  background: rgb(var(--electric-blue-rgb) / 0.08);
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.lecture-quiz-feedback.is-correct {
+  border-inline-start-color: var(--color-accent);
+}
+
+.lecture-quiz-feedback.is-incorrect {
+  border-inline-start-color: var(--color-violet);
+}
+
+.lecture-quiz-submit {
+  border-color: var(--electric-blue);
+  background: var(--electric-blue);
+  color: var(--electric-ice);
+}
+
+.lecture-quiz-submit:disabled,
+.lecture-footer-actions > button:disabled {
+  cursor: not-allowed;
+  opacity: 0.52;
+}
+
+.lecture-footer-nav {
+  display: grid;
+  gap: 1rem;
+  margin-block-start: 2.5rem;
+  padding-block-start: 1rem;
+  border-block-start: 4px solid var(--electric-navy);
+}
+
+.lecture-footer-actions {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 1px;
+  background: var(--border-medium);
+  border: 1px solid var(--border-medium);
+}
+
+.lecture-footer-actions > a,
+.lecture-footer-actions > button,
+.lecture-nav-placeholder {
+  display: grid;
+  align-content: center;
+  min-width: 0;
+  min-height: 5.25rem;
+  padding: 0.9rem 1rem;
+  background: var(--electric-mist);
+  color: var(--color-brand);
+  text-decoration: none;
+}
+
+.lecture-footer-actions > a:last-child {
+  text-align: end;
+}
+
+.lecture-footer-actions > a span,
+.lecture-nav-placeholder {
+  color: var(--electric-blue);
+  font-family: "Geist Mono";
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.04rem;
+  text-transform: uppercase;
+}
+
+.lecture-footer-actions > a strong {
+  margin-block-start: 0.35rem;
+  overflow-wrap: anywhere;
+  font-size: 0.9rem;
+  line-height: 1.25;
+}
+
+.lecture-footer-actions > a:hover,
+.lecture-footer-actions > a:focus-visible {
+  background: rgb(var(--electric-blue-rgb) / 0.1);
+}
+
+.lecture-footer-actions > button {
+  min-width: 10rem;
+  border: 0;
+  background: var(--color-accent);
+  color: var(--electric-navy);
+}
+
+.lecture-completion-message {
+  min-height: 1.3rem;
+  color: var(--electric-blue);
+  font-family: "Geist Mono";
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 1100px) and (min-width: 761px) {
+  .course-detail-layout,
+  .lecture-layout {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+}
+
+@media (max-width: 760px) {
+  .lecture-course-progress {
+    margin-block-end: 0.5rem;
+  }
+
+  .lecture-player-controls {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .lecture-player-controls > span {
+    grid-column: 2;
+    min-width: 0;
+    text-align: start;
+  }
+
+  .lecture-objectives {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+
+  .lecture-footer-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .lecture-footer-actions > a:last-child {
+    text-align: start;
+  }
+
+  .lecture-footer-actions > button {
+    min-width: 0;
+    min-height: var(--touch-target);
+  }
+}
+
+@media (max-width: 340px) {
+  .lecture-player-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .lecture-player-controls > span {
+    grid-column: 1;
+  }
+
+  .lecture-checklist label {
+    grid-template-columns: 1.1rem 1.5rem minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+}

@@ -1,0 +1,1816 @@
+.dashboard-shell {
+  --dashboard-gutter: clamp(1rem, 4vw, 1.5rem);
+  padding-block-start: clamp(6rem, 9vw, 8rem);
+  background: var(--electric-sky);
+}
+
+.dashboard-shell > .container {
+  max-width: var(--content-wide);
+}
+
+.dashboard-page-index,
+.dashboard-section-heading > span,
+.dashboard-section-heading > p,
+.dashboard-course-index,
+.dashboard-highlight-index,
+.dashboard-game-heading > span,
+.dashboard-progress-label,
+.dashboard-stat-grid span {
+  font-family: "Geist Mono";
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06rem;
+  text-transform: uppercase;
+}
+
+.dashboard-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(18rem, 0.6fr);
+  gap: 1rem 3rem;
+  min-height: 27rem;
+  margin-block-end: clamp(3rem, 6vw, 6rem);
+  padding: clamp(1.5rem, 4vw, 3.5rem);
+  border-block-start: 4px solid var(--color-accent);
+  background: var(--electric-navy);
+  color: var(--electric-ice);
+}
+
+.dashboard-page-index {
+  grid-column: 1 / -1;
+  color: var(--color-accent);
+}
+
+.dashboard-header > p.sm {
+  align-self: end;
+  color: var(--electric-cyan);
+}
+
+.dashboard-header h1 {
+  align-self: end;
+  max-width: 8ch;
+  margin-inline-start: -0.04em;
+  font-size: clamp(5rem, 8vw, 8.5rem);
+  line-height: 0.82;
+  color: var(--electric-ice);
+  text-align: start;
+}
+
+.dashboard-header p.lg {
+  align-self: end;
+  max-width: 34ch;
+  margin: 0;
+  color: rgb(var(--electric-ice-rgb) / 0.7);
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.4;
+  text-align: start;
+}
+
+.dashboard-primary-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(19rem, 0.65fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.dashboard-section-heading {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: end;
+  padding-block-end: 1.25rem;
+  border-block-end: 2px solid var(--electric-navy);
+}
+
+.dashboard-section-heading > span,
+.dashboard-course-index,
+.dashboard-highlight-index {
+  color: var(--electric-blue);
+}
+
+.dashboard-section-heading h2 {
+  max-width: 8ch;
+  font-size: clamp(3.5rem, 6vw, 6rem);
+  line-height: 0.84;
+  text-align: start;
+}
+
+.dashboard-section-heading > p {
+  max-width: 10rem;
+  color: rgb(var(--color-brand-rgb) / 0.58);
+  line-height: 1.4;
+  text-align: end;
+}
+
+.dashboard-course-list {
+  display: grid;
+  gap: 0;
+}
+
+.dashboard-course-card {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  gap: 1rem;
+  min-width: 0;
+  padding-block: 1.5rem;
+  border-block-end: 1px solid var(--border-medium);
+}
+
+.dashboard-course-card[data-course-variant="featured"] {
+  grid-template-columns: 2rem minmax(0, 1fr) minmax(11rem, 0.45fr);
+  min-height: 24rem;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  border-block-end: 0;
+  background: var(--electric-mist);
+}
+
+.dashboard-course-copy {
+  min-width: 0;
+}
+
+.dashboard-course-card h3 {
+  max-width: 11ch;
+  margin: 0;
+  font-size: clamp(2.6rem, 5vw, 4.75rem);
+  line-height: 0.88;
+  text-align: start;
+}
+
+.dashboard-course-card[data-course-variant="featured"] h3 {
+  font-size: clamp(4rem, 6vw, 6rem);
+}
+
+.dashboard-course-copy > p {
+  max-width: 44ch;
+  margin-top: 1rem;
+  color: rgb(var(--color-brand-rgb) / 0.66);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.dashboard-progress-label {
+  grid-column: 3;
+  grid-row: 1;
+  display: grid;
+  align-content: end;
+  gap: 0.5rem;
+  margin: 0;
+  text-align: end;
+}
+
+.dashboard-progress-label strong {
+  color: var(--electric-blue);
+  font-family: "Big Shoulders Display";
+  font-size: clamp(3rem, 6vw, 5rem);
+  line-height: 0.8;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.dashboard-course-card .progress-track {
+  grid-column: 2 / 4;
+  height: 0.65rem;
+}
+
+.dashboard-course-action {
+  grid-column: 2 / 4;
+  margin: 0;
+}
+
+.dashboard-course-card[data-course-variant="compact"] {
+  grid-template-columns: 2rem minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+.dashboard-course-card[data-course-variant="compact"] h3 {
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+}
+
+.dashboard-course-card[data-course-variant="compact"] .dashboard-progress-label {
+  align-self: center;
+}
+
+.dashboard-game-panel {
+  display: grid;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border-block-start: 4px solid var(--color-violet);
+  background: var(--electric-navy);
+  color: var(--electric-ice);
+}
+
+.dashboard-game-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block-end: 1rem;
+  border-block-end: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+}
+
+.dashboard-game-heading p,
+.dashboard-game-heading > span {
+  color: rgb(var(--electric-ice-rgb) / 0.64);
+}
+
+.dashboard-game-panel h3 {
+  max-width: 8ch;
+  font-size: clamp(4rem, 7vw, 7rem);
+  line-height: 0.82;
+  color: var(--color-violet);
+}
+
+.dashboard-stat-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+  border-block: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+}
+
+.dashboard-stat-grid > div {
+  display: grid;
+  gap: 0.5rem;
+  min-height: 7rem;
+  padding: 1rem;
+  border: 0;
+  border-inline-end: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+  border-block-end: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+  background: transparent;
+}
+
+.dashboard-stat-grid > div:nth-child(even) {
+  border-inline-end: 0;
+}
+
+.dashboard-stat-grid > div:nth-last-child(-n + 2) {
+  border-block-end: 0;
+}
+
+.dashboard-stat-grid span {
+  color: rgb(var(--electric-ice-rgb) / 0.56);
+}
+
+.dashboard-stat-grid strong {
+  align-self: end;
+  color: var(--color-accent);
+  font-family: "Big Shoulders Display";
+  font-size: clamp(2.5rem, 4vw, 3.75rem);
+  line-height: 0.85;
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+.dashboard-game-panel > .button {
+  justify-content: space-between;
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem 1rem;
+  background: var(--color-accent);
+}
+
+.dashboard-highlights {
+  display: grid;
+  grid-template-columns: 1fr repeat(2, minmax(0, 0.75fr));
+  gap: 1px;
+  margin-top: clamp(4rem, 8vw, 8rem);
+  background: var(--border-medium);
+  border-block: 1px solid var(--border-medium);
+}
+
+.dashboard-section-heading--highlights {
+  align-self: stretch;
+  padding: 1.5rem;
+  border: 0;
+  background: var(--color-bg-warm);
+}
+
+.dashboard-section-heading--highlights h2 {
+  font-size: clamp(3.25rem, 5vw, 5rem);
+}
+
+.dashboard-highlight-card {
+  display: grid;
+  grid-template-columns: 1.5rem minmax(0, 1fr);
+  gap: 1rem;
+  min-height: 17rem;
+  padding: 1.5rem;
+  background: var(--electric-mist);
+}
+
+.dashboard-highlight-card h3 {
+  max-width: 11ch;
+  margin-block: 0.65rem;
+  font-size: clamp(2.25rem, 4vw, 3.5rem);
+  line-height: 0.9;
+  text-align: start;
+}
+
+.dashboard-highlight-card div > p:last-child {
+  max-width: 34ch;
+  color: rgb(var(--color-brand-rgb) / 0.66);
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+@media (max-width: 1000px) {
+  .dashboard-primary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-highlights {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dashboard-section-heading--highlights {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 700px) {
+  .dashboard-shell {
+    --dashboard-gutter: 1rem;
+    padding: 5rem 0 0;
+  }
+
+  .dashboard-shell > .container {
+    padding: 0;
+  }
+
+  .dashboard-header {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+    min-height: 38svh;
+    margin: 0;
+    padding: 1.25rem var(--dashboard-gutter) 1.75rem;
+  }
+
+  .dashboard-page-index {
+    margin-bottom: auto;
+  }
+
+  .dashboard-header > p.sm {
+    display: none;
+  }
+
+  .dashboard-header h1 {
+    max-width: 7.5ch;
+    font-size: clamp(4rem, 19vw, 5.5rem);
+  }
+
+  .dashboard-header p.lg {
+    max-width: 31ch;
+    font-size: 0.92rem;
+  }
+
+  .dashboard-learning-panel {
+    padding: 3.5rem var(--dashboard-gutter) 0;
+  }
+
+  .dashboard-section-heading {
+    grid-template-columns: 1.25rem minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .dashboard-section-heading h2 {
+    font-size: clamp(3.5rem, 16vw, 4.75rem);
+  }
+
+  .dashboard-section-heading > p {
+    grid-column: 2;
+    max-width: none;
+    text-align: start;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] {
+    grid-template-columns: 1.5rem minmax(0, 1fr) auto;
+    min-height: 26rem;
+    margin-inline: -1rem;
+    padding: 1.35rem var(--dashboard-gutter);
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] h3 {
+    font-size: clamp(3.75rem, 17vw, 5rem);
+  }
+
+  .dashboard-course-card .dashboard-course-copy {
+    grid-column: 2 / 4;
+  }
+
+  .dashboard-course-card .dashboard-progress-label {
+    grid-column: 2 / 4;
+    grid-row: auto;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    text-align: start;
+  }
+
+  .dashboard-course-card .progress-track,
+  .dashboard-course-action {
+    grid-column: 2 / 4;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] {
+    grid-template-columns: 1.5rem minmax(0, 1fr);
+    gap: 0.75rem;
+    padding-block: 1.25rem;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-course-copy,
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-progress-label,
+  .dashboard-course-card[data-course-variant="compact"] .progress-track,
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-course-action {
+    grid-column: 2;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-course-copy > p {
+    display: none;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-progress-label {
+    align-items: center;
+    padding-block-start: 0.75rem;
+    border-block-start: 1px solid var(--border-medium);
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-progress-label strong {
+    font-size: 2.5rem;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-course-action .button {
+    min-height: 2.75rem;
+    padding-block: 0.6rem;
+  }
+
+  .dashboard-game-panel {
+    margin-top: 4rem;
+    padding: 1.35rem var(--dashboard-gutter);
+  }
+
+  .dashboard-game-panel h3 {
+    font-size: clamp(4.5rem, 21vw, 6rem);
+  }
+
+  .dashboard-highlights {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 4rem;
+    background: transparent;
+  }
+
+  .dashboard-section-heading--highlights {
+    grid-column: auto;
+    padding: 2.5rem var(--dashboard-gutter) 1.5rem;
+  }
+
+  .dashboard-highlight-card {
+    min-height: auto;
+    padding: 1.35rem var(--dashboard-gutter);
+    border-block-start: 1px solid var(--border-medium);
+  }
+}
+
+@media (max-width: 340px) {
+  .dashboard-shell {
+    --dashboard-gutter: 0.75rem;
+  }
+
+  .dashboard-header h1 {
+    font-size: 3.7rem;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] {
+    margin-inline: -0.75rem;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] h3 {
+    font-size: 3.5rem;
+  }
+
+  .dashboard-stat-grid > div {
+    padding: 0.75rem;
+  }
+}
+
+/* Product dashboard layer: richer member, rank, activity, and schedule surfaces. */
+.dashboard-shell {
+  background:
+    radial-gradient(circle at 82% 7%, rgb(var(--electric-cyan-rgb) / 0.12), transparent 24rem),
+    var(--electric-sky);
+}
+
+.dashboard-page-index,
+.dashboard-member-card span,
+.dashboard-course-tags,
+.dashboard-next-lesson span,
+.dashboard-next-lesson small,
+.dashboard-rank-identity > div:last-child > span,
+.dashboard-season-position > span,
+.dashboard-rank-progress,
+.dashboard-signal-panel header > span,
+.dashboard-match-row span,
+.dashboard-match-row small,
+.dashboard-rp-delta,
+.dashboard-activity-row small,
+.dashboard-activity-row time,
+.dashboard-schedule-row small,
+.dashboard-schedule-row time {
+  font-family: "Geist Mono";
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.055rem;
+  text-transform: uppercase;
+}
+
+.dashboard-header {
+  grid-template-columns: minmax(0, 1.05fr) minmax(24rem, 0.95fr);
+  gap: clamp(2rem, 5vw, 5rem);
+  min-height: 37rem;
+  background:
+    linear-gradient(rgb(var(--electric-ice-rgb) / 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--electric-ice-rgb) / 0.055) 1px, transparent 1px),
+    var(--electric-navy);
+  background-size: 3.5rem 3.5rem, 3.5rem 3.5rem, auto;
+}
+
+.dashboard-welcome {
+  align-self: end;
+}
+
+.dashboard-welcome > p.sm {
+  color: var(--electric-cyan);
+}
+
+.dashboard-welcome h1 {
+  max-width: 8ch;
+  margin-block: 1rem 1.5rem;
+  font-size: clamp(5rem, 7.7vw, 8rem);
+}
+
+.dashboard-welcome h1 span {
+  display: block;
+  color: var(--color-accent);
+}
+
+.dashboard-welcome p.lg {
+  max-width: 40ch;
+  margin: 0;
+  color: rgb(var(--electric-ice-rgb) / 0.7);
+  font-size: clamp(1rem, 1.4vw, 1.2rem);
+  line-height: 1.45;
+  text-align: start;
+}
+
+.dashboard-member-card {
+  align-self: end;
+  display: grid;
+  gap: 1.5rem;
+  padding: clamp(1.25rem, 2vw, 1.75rem);
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+  background: rgb(var(--electric-navy-rgb) / 0.78);
+  box-shadow: 1rem 1rem 0 rgb(var(--electric-blue-rgb) / 0.22);
+}
+
+.dashboard-member-identity {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: center;
+  padding-block-end: 1.25rem;
+  border-block-end: 1px solid rgb(var(--electric-ice-rgb) / 0.18);
+}
+
+.dashboard-member-avatar {
+  display: grid;
+  place-items: center;
+  width: 3.75rem;
+  aspect-ratio: 1;
+  border: 1px solid var(--electric-cyan);
+  background: var(--electric-blue);
+  color: var(--electric-ice);
+  font-family: "Big Shoulders Display";
+  font-size: 2rem;
+  font-weight: 900;
+}
+
+.dashboard-member-identity > div:nth-child(2) {
+  display: grid;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.dashboard-member-identity > div:nth-child(2) > span,
+.dashboard-goal-copy > span {
+  color: rgb(var(--electric-ice-rgb) / 0.54);
+}
+
+.dashboard-member-identity strong {
+  overflow-wrap: anywhere;
+  color: var(--electric-ice);
+  font-family: "PP Neue Montreal";
+  font-size: 1.05rem;
+}
+
+.dashboard-member-identity p,
+.dashboard-goal-copy p {
+  color: rgb(var(--electric-ice-rgb) / 0.62);
+  font-size: 0.85rem;
+  line-height: 1.35;
+}
+
+.dashboard-member-streak {
+  display: grid;
+  justify-items: end;
+  color: rgb(var(--electric-ice-rgb) / 0.58);
+  line-height: 1.15;
+}
+
+.dashboard-member-streak b {
+  color: var(--color-accent);
+  font-family: "Big Shoulders Display";
+  font-size: 2.5rem;
+  line-height: 0.8;
+}
+
+.dashboard-goal-block {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: center;
+}
+
+.dashboard-goal-ring {
+  position: relative;
+  display: grid;
+  place-content: center;
+  width: 7.25rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: conic-gradient(var(--color-accent) var(--goal-progress), rgb(var(--electric-ice-rgb) / 0.12) 0);
+  text-align: center;
+}
+
+.dashboard-goal-ring::before {
+  content: "";
+  position: absolute;
+  inset: 0.62rem;
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.12);
+  border-radius: inherit;
+  background: var(--electric-navy);
+}
+
+.dashboard-goal-ring strong,
+.dashboard-goal-ring span {
+  position: relative;
+  z-index: 1;
+}
+
+.dashboard-goal-ring strong {
+  color: var(--electric-ice);
+  font-family: "Big Shoulders Display";
+  font-size: 2.25rem;
+  line-height: 0.86;
+}
+
+.dashboard-goal-ring span {
+  color: rgb(var(--electric-ice-rgb) / 0.58);
+  font-size: 0.62rem;
+}
+
+.dashboard-goal-copy {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.dashboard-goal-copy strong {
+  color: var(--color-accent);
+  font-family: "Big Shoulders Display";
+  font-size: clamp(2rem, 3vw, 3rem);
+  line-height: 0.9;
+  text-transform: uppercase;
+}
+
+.dashboard-week-strip {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.dashboard-week-strip > span {
+  display: grid;
+  place-items: center;
+  min-height: 2.25rem;
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.16);
+  color: rgb(var(--electric-ice-rgb) / 0.54);
+}
+
+.dashboard-week-strip > span[data-state="complete"] {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--electric-navy);
+}
+
+.dashboard-week-strip > span[data-state="current"] {
+  border-color: var(--electric-cyan);
+  color: var(--electric-cyan);
+  box-shadow: inset 0 -0.2rem 0 var(--electric-cyan);
+}
+
+.dashboard-primary-grid {
+  grid-template-columns: minmax(0, 1.35fr) minmax(20rem, 0.65fr);
+}
+
+.dashboard-course-card[data-course-variant="featured"] {
+  grid-template-columns: 2rem minmax(12rem, 0.72fr) minmax(0, 1.28fr) auto;
+  grid-template-rows: auto auto auto;
+  gap: 1.25rem;
+  min-height: 31rem;
+  box-shadow: var(--shadow-card);
+}
+
+.dashboard-course-index {
+  grid-column: 1;
+  grid-row: 1 / 4;
+}
+
+.dashboard-course-image {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-medium);
+  background: var(--electric-sky);
+}
+
+.dashboard-course-image img {
+  object-fit: cover;
+}
+
+.dashboard-course-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 55%, rgb(var(--electric-navy-rgb) / 0.72));
+  pointer-events: none;
+}
+
+.dashboard-course-image > span {
+  position: absolute;
+  z-index: 1;
+  inset-inline: 0.75rem;
+  inset-block-end: 0.75rem;
+  color: var(--electric-ice);
+}
+
+.dashboard-course-card[data-course-variant="featured"] .dashboard-course-image {
+  grid-column: 2;
+  grid-row: 1 / 4;
+  min-height: 23rem;
+}
+
+.dashboard-course-card[data-course-variant="featured"] .dashboard-course-copy {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.dashboard-course-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-block-end: 1rem;
+}
+
+.dashboard-course-tags span {
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--border-medium);
+  color: rgb(var(--color-brand-rgb) / 0.64);
+}
+
+.dashboard-course-card h3 {
+  overflow-wrap: normal;
+  text-wrap: balance;
+}
+
+.dashboard-course-card[data-course-variant="featured"] h3 {
+  max-width: 100%;
+  font-size: clamp(3.4rem, 5vw, 5.5rem);
+}
+
+.dashboard-course-copy > p {
+  line-height: 1.42;
+}
+
+.dashboard-next-lesson {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.35rem 1rem;
+  margin-top: 1.25rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid var(--border-medium);
+}
+
+.dashboard-next-lesson span {
+  grid-column: 1 / -1;
+  color: var(--electric-blue);
+}
+
+.dashboard-next-lesson strong {
+  min-width: 0;
+  font-family: "PP Neue Montreal";
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+.dashboard-next-lesson small {
+  align-self: center;
+  color: rgb(var(--color-brand-rgb) / 0.54);
+  white-space: nowrap;
+}
+
+.dashboard-course-card[data-course-variant="featured"] .dashboard-progress-label {
+  grid-column: 4;
+  grid-row: 1;
+}
+
+.dashboard-course-card[data-course-variant="featured"] .progress-track {
+  grid-column: 3 / 5;
+  grid-row: 2;
+  align-self: end;
+}
+
+.dashboard-course-card[data-course-variant="featured"] .dashboard-course-action {
+  grid-column: 3 / 5;
+  grid-row: 3;
+}
+
+.dashboard-course-card[data-course-variant="compact"] {
+  grid-template-columns: 2rem 8rem minmax(0, 1fr) auto;
+  grid-template-rows: auto auto auto;
+  gap: 1rem;
+}
+
+.dashboard-course-card[data-course-variant="compact"] .dashboard-course-image {
+  grid-column: 2;
+  grid-row: 1 / 4;
+  min-height: 9.5rem;
+}
+
+.dashboard-course-card[data-course-variant="compact"] .dashboard-course-copy {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.dashboard-course-card[data-course-variant="compact"] .dashboard-course-copy > p {
+  display: none;
+}
+
+.dashboard-course-card[data-course-variant="compact"] .dashboard-next-lesson {
+  margin-top: 0.85rem;
+  padding-top: 0.75rem;
+}
+
+.dashboard-course-card[data-course-variant="compact"] .dashboard-progress-label {
+  grid-column: 4;
+  grid-row: 1;
+}
+
+.dashboard-course-card[data-course-variant="compact"] .progress-track {
+  grid-column: 3 / 5;
+  grid-row: 2;
+}
+
+.dashboard-course-card[data-course-variant="compact"] .dashboard-course-action {
+  grid-column: 3 / 5;
+  grid-row: 3;
+}
+
+.dashboard-empty-card {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(2rem, 5vw, 4rem);
+  background: var(--electric-mist);
+}
+
+.dashboard-empty-card h3 {
+  max-width: 9ch;
+}
+
+.dashboard-empty-card > p:not(.sm) {
+  max-width: 38ch;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.dashboard-game-panel {
+  position: sticky;
+  top: 5.5rem;
+}
+
+.dashboard-game-heading > span {
+  max-width: 15rem;
+  text-align: end;
+}
+
+.dashboard-rank-identity {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1rem;
+  align-items: center;
+}
+
+.dashboard-rank-emblem {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 6.5rem;
+  aspect-ratio: 1;
+  border: 1px solid var(--color-violet);
+  background:
+    linear-gradient(135deg, rgb(var(--color-violet-rgb) / 0.35), transparent 58%),
+    rgb(var(--electric-blue-rgb) / 0.14);
+  transform: rotate(4deg);
+}
+
+.dashboard-rank-emblem::before {
+  content: "";
+  position: absolute;
+  inset: 0.55rem;
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.3);
+}
+
+.dashboard-rank-emblem span {
+  position: relative;
+  color: var(--color-accent);
+  font-family: "Big Shoulders Display";
+  font-size: 4rem;
+  font-weight: 900;
+  line-height: 1;
+  transform: rotate(-4deg);
+}
+
+.dashboard-rank-identity > div:last-child {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.dashboard-rank-identity > div:last-child > span {
+  color: rgb(var(--electric-ice-rgb) / 0.58);
+}
+
+.dashboard-season-position {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.35rem 1rem;
+  padding: 1rem;
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.18);
+  background: rgb(var(--electric-ice-rgb) / 0.06);
+}
+
+.dashboard-season-position > span {
+  color: rgb(var(--electric-ice-rgb) / 0.56);
+}
+
+.dashboard-season-position > strong {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: center;
+  color: var(--color-accent);
+  font-family: "Big Shoulders Display";
+  font-size: 3.5rem;
+  line-height: 0.8;
+}
+
+.dashboard-season-position p {
+  color: rgb(var(--electric-ice-rgb) / 0.7);
+  font-size: 0.82rem;
+  line-height: 1.35;
+}
+
+.dashboard-rank-progress {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.dashboard-rank-progress > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: rgb(var(--electric-ice-rgb) / 0.68);
+}
+
+.dashboard-rank-progress > div:nth-child(2) {
+  height: 0.55rem;
+  overflow: hidden;
+  background: rgb(var(--electric-ice-rgb) / 0.14);
+}
+
+.dashboard-rank-progress > div:nth-child(2) span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-violet), var(--electric-cyan));
+}
+
+.dashboard-rank-progress p {
+  color: var(--color-accent);
+  font-family: "Geist Mono";
+  font-size: 0.68rem;
+  text-transform: uppercase;
+}
+
+.dashboard-signal-section {
+  margin-top: clamp(4rem, 8vw, 8rem);
+}
+
+.dashboard-section-heading--signals {
+  margin-bottom: 1.5rem;
+}
+
+.dashboard-section-heading--signals h2 {
+  max-width: none;
+}
+
+.dashboard-signal-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1px;
+  border-block: 1px solid var(--border-medium);
+  background: var(--border-medium);
+}
+
+.dashboard-signal-panel {
+  min-width: 0;
+  padding: 1.5rem;
+  background: var(--electric-mist);
+}
+
+.dashboard-matches-panel {
+  grid-column: span 5;
+}
+
+.dashboard-community-panel {
+  grid-column: span 4;
+  background: var(--color-bg-warm);
+}
+
+.dashboard-schedule-panel {
+  grid-column: span 3;
+  background: var(--electric-navy);
+  color: var(--electric-ice);
+}
+
+.dashboard-signal-panel > header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: end;
+  padding-block-end: 1rem;
+  border-block-end: 1px solid var(--border-medium);
+}
+
+.dashboard-signal-panel > header h3 {
+  max-width: 9ch;
+  margin-top: 0.35rem;
+  font-size: clamp(2.5rem, 4vw, 3.75rem);
+  line-height: 0.86;
+  text-align: start;
+}
+
+.dashboard-signal-panel > header > span {
+  color: rgb(var(--color-brand-rgb) / 0.55);
+  text-align: end;
+}
+
+.dashboard-schedule-panel > header {
+  border-color: rgb(var(--electric-ice-rgb) / 0.2);
+}
+
+.dashboard-schedule-panel > header h3 {
+  color: var(--electric-ice);
+}
+
+.dashboard-schedule-panel > header > span,
+.dashboard-schedule-panel > header p {
+  color: rgb(var(--electric-ice-rgb) / 0.6);
+}
+
+.dashboard-match-list,
+.dashboard-activity-list,
+.dashboard-schedule-list {
+  display: grid;
+}
+
+.dashboard-match-row {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr) auto auto;
+  gap: 0.85rem;
+  align-items: center;
+  padding-block: 1rem;
+  border-block-end: 1px solid var(--border-medium);
+}
+
+.dashboard-match-result {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  min-height: 3rem;
+  border: 1px solid var(--electric-blue);
+  color: var(--electric-blue);
+  font-size: 1rem;
+}
+
+.dashboard-match-result small {
+  font-size: 0.5rem;
+}
+
+.dashboard-match-result[data-result="win"] {
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+  color: var(--electric-navy);
+}
+
+.dashboard-match-result[data-result="loss"] {
+  border-color: var(--color-violet);
+  color: var(--electric-navy);
+  box-shadow: inset 0 -0.2rem 0 var(--color-violet);
+}
+
+.dashboard-match-row > div {
+  display: grid;
+  gap: 0.3rem;
+  min-width: 0;
+}
+
+.dashboard-match-row > div strong {
+  overflow-wrap: anywhere;
+  font-family: "PP Neue Montreal";
+  font-size: 0.95rem;
+}
+
+.dashboard-match-row > div span {
+  color: rgb(var(--color-brand-rgb) / 0.54);
+  font-size: 0.62rem;
+}
+
+.dashboard-match-row > div:nth-child(3) {
+  justify-items: end;
+}
+
+.dashboard-rp-delta {
+  min-width: 4rem;
+  color: var(--electric-blue);
+  text-align: end;
+}
+
+.dashboard-rp-delta[data-result="loss"] {
+  color: var(--color-violet);
+}
+
+.dashboard-activity-row {
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  gap: 0.9rem;
+  padding-block: 1rem;
+  border-block-end: 1px solid var(--border-medium);
+}
+
+.dashboard-activity-row > span {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  background: var(--electric-blue);
+  color: var(--electric-ice);
+  font-family: "Geist Mono";
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.dashboard-activity-row:nth-child(2) > span {
+  background: var(--color-accent);
+  color: var(--electric-navy);
+}
+
+.dashboard-activity-row:nth-child(3) > span {
+  background: var(--color-violet);
+  color: var(--electric-navy);
+}
+
+.dashboard-activity-row > div {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.dashboard-activity-row small,
+.dashboard-activity-row time {
+  color: rgb(var(--color-brand-rgb) / 0.52);
+}
+
+.dashboard-activity-row strong {
+  overflow-wrap: anywhere;
+  font-family: "PP Neue Montreal";
+  font-size: 1rem;
+  line-height: 1.25;
+}
+
+.dashboard-activity-row p {
+  color: rgb(var(--color-brand-rgb) / 0.66);
+  font-size: 0.88rem;
+  line-height: 1.38;
+}
+
+.dashboard-schedule-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1rem;
+  padding-block: 1rem;
+  border-block-end: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+}
+
+.dashboard-schedule-row > div:first-child {
+  display: grid;
+  align-content: start;
+  min-width: 3.25rem;
+  padding: 0.55rem;
+  border: 1px solid var(--electric-cyan);
+  text-align: center;
+}
+
+.dashboard-schedule-row > div:first-child span {
+  color: var(--electric-cyan);
+  font-family: "Geist Mono";
+  font-size: 0.62rem;
+  font-weight: 700;
+}
+
+.dashboard-schedule-row > div:first-child strong {
+  color: var(--electric-ice);
+  font-family: "Big Shoulders Display";
+  font-size: 2.1rem;
+  line-height: 0.9;
+}
+
+.dashboard-schedule-row > div:last-child {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.dashboard-schedule-row small,
+.dashboard-schedule-row time {
+  color: rgb(var(--electric-ice-rgb) / 0.58);
+}
+
+.dashboard-schedule-row > div:last-child strong {
+  overflow-wrap: anywhere;
+  color: var(--electric-ice);
+  font-family: "PP Neue Montreal";
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+.dashboard-schedule-panel > .button {
+  justify-content: space-between;
+  width: 100%;
+  margin-top: 1.25rem;
+}
+
+.dashboard-schedule-panel > .button .button-label {
+  color: var(--electric-ice);
+}
+
+.dashboard-shell--loading,
+.dashboard-shell--state {
+  min-height: 100svh;
+}
+
+.dashboard-loading-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(20rem, 0.7fr);
+  gap: 1.5rem;
+}
+
+.dashboard-skeleton {
+  display: grid;
+  align-content: end;
+  gap: 1rem;
+  padding: 2rem;
+  border-block-start: 4px solid var(--border-medium);
+  background: rgb(var(--electric-mist-rgb) / 0.72);
+}
+
+.dashboard-skeleton span {
+  display: block;
+  height: 1rem;
+  background: var(--border-medium);
+}
+
+.dashboard-skeleton span:nth-child(1) {
+  width: 28%;
+}
+
+.dashboard-skeleton span:nth-child(2) {
+  width: 74%;
+  height: 4.5rem;
+}
+
+.dashboard-skeleton span:nth-child(3) {
+  width: 54%;
+}
+
+.dashboard-skeleton--hero {
+  grid-column: 1 / -1;
+  min-height: 26rem;
+  background: rgb(var(--electric-navy-rgb) / 0.94);
+}
+
+.dashboard-skeleton--hero span {
+  background: rgb(var(--electric-ice-rgb) / 0.18);
+}
+
+.dashboard-skeleton--wide,
+.dashboard-skeleton--side {
+  min-height: 22rem;
+}
+
+.dashboard-state-card {
+  display: grid;
+  gap: 1.25rem;
+  max-width: 68rem;
+  min-height: 32rem;
+  align-content: end;
+  padding: clamp(1.5rem, 5vw, 4rem);
+  border-block-start: 4px solid var(--color-accent);
+  background: var(--electric-navy);
+  color: var(--electric-ice);
+}
+
+.dashboard-state-card h1 {
+  max-width: 9ch;
+  color: var(--electric-ice);
+  font-size: clamp(4rem, 8vw, 7rem);
+  line-height: 0.82;
+  text-align: start;
+}
+
+.dashboard-state-card p.lg {
+  max-width: 38ch;
+  color: rgb(var(--electric-ice-rgb) / 0.7);
+  font-size: 1rem;
+  line-height: 1.45;
+}
+
+.dashboard-state-card button {
+  width: max-content;
+  min-height: var(--touch-target);
+  padding: 0.75rem 1rem;
+  border: 0;
+  background: var(--color-accent);
+  color: var(--electric-navy);
+  cursor: pointer;
+  font-family: "PP Pangram Sans";
+  font-weight: 900;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1200px) {
+  .dashboard-header {
+    grid-template-columns: minmax(0, 0.9fr) minmax(22rem, 1.1fr);
+  }
+
+  .dashboard-primary-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(19rem, 0.85fr);
+    gap: 2rem;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] {
+    grid-template-columns: 1.5rem minmax(10rem, 0.62fr) minmax(0, 1.38fr);
+    grid-template-rows: auto auto auto auto;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] .dashboard-progress-label {
+    grid-column: 3;
+    grid-row: 2;
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    text-align: start;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] .progress-track {
+    grid-column: 3;
+    grid-row: 3;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] .dashboard-course-action {
+    grid-column: 3;
+    grid-row: 4;
+  }
+
+  .dashboard-matches-panel {
+    grid-column: span 7;
+  }
+
+  .dashboard-community-panel {
+    grid-column: span 5;
+  }
+
+  .dashboard-schedule-panel {
+    grid-column: 1 / -1;
+  }
+
+  .dashboard-schedule-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1px;
+    background: rgb(var(--electric-ice-rgb) / 0.2);
+  }
+
+  .dashboard-schedule-row {
+    padding: 1rem;
+    border: 0;
+    background: var(--electric-navy);
+  }
+}
+
+@media (max-width: 1100px) {
+  .dashboard-header {
+    grid-template-columns: 1fr;
+    min-height: auto;
+  }
+
+  .dashboard-welcome,
+  .dashboard-member-card {
+    align-self: auto;
+  }
+
+  .dashboard-member-card {
+    max-width: 42rem;
+  }
+
+  .dashboard-primary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-game-panel {
+    position: relative;
+    top: auto;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .dashboard-game-heading,
+  .dashboard-game-panel > .button {
+    grid-column: 1 / -1;
+  }
+
+  .dashboard-rank-progress,
+  .dashboard-stat-grid {
+    grid-column: 2;
+  }
+
+  .dashboard-rank-progress {
+    grid-row: 2;
+  }
+}
+
+@media (max-width: 760px) {
+  .dashboard-shell {
+    --dashboard-gutter: 1rem;
+    padding: 5rem 0 0;
+  }
+
+  .dashboard-shell > .container {
+    padding: 0;
+  }
+
+  .dashboard-header {
+    gap: 1.5rem;
+    min-height: auto;
+    margin: 0;
+    padding: 1.25rem var(--dashboard-gutter) 2rem;
+    border-block-start-width: 2px;
+    background-size: 2.5rem 2.5rem, 2.5rem 2.5rem, auto;
+  }
+
+  .dashboard-welcome h1 {
+    max-width: 7.5ch;
+    font-size: clamp(4rem, 19vw, 5.4rem);
+  }
+
+  .dashboard-welcome p.lg {
+    max-width: 32ch;
+    font-size: 0.92rem;
+  }
+
+  .dashboard-member-card {
+    gap: 1.15rem;
+    padding: 1.1rem;
+    box-shadow: 0.5rem 0.5rem 0 rgb(var(--electric-blue-rgb) / 0.22);
+  }
+
+  .dashboard-member-identity {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .dashboard-member-streak {
+    grid-column: 2;
+    grid-template-columns: auto auto;
+    justify-content: start;
+    align-items: baseline;
+    gap: 0.4rem;
+  }
+
+  .dashboard-member-streak b {
+    font-size: 2rem;
+  }
+
+  .dashboard-goal-ring {
+    width: 5.75rem;
+  }
+
+  .dashboard-goal-ring strong {
+    font-size: 1.85rem;
+  }
+
+  .dashboard-goal-copy strong {
+    font-size: 2rem;
+  }
+
+  .dashboard-learning-panel {
+    padding: 3.5rem var(--dashboard-gutter) 0;
+  }
+
+  .dashboard-section-heading {
+    grid-template-columns: 1.25rem minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .dashboard-section-heading h2 {
+    font-size: clamp(3.5rem, 16vw, 4.75rem);
+  }
+
+  .dashboard-section-heading > p {
+    grid-column: 2;
+    max-width: none;
+    text-align: start;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] {
+    grid-template-columns: 1.25rem minmax(0, 1fr);
+    grid-template-rows: auto;
+    gap: 1rem;
+    min-height: auto;
+    margin-inline: calc(var(--dashboard-gutter) * -1);
+    padding: 1.25rem var(--dashboard-gutter) 1.5rem;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] .dashboard-course-index {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] .dashboard-course-image {
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 11rem;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] .dashboard-course-copy,
+  .dashboard-course-card[data-course-variant="featured"] .dashboard-progress-label,
+  .dashboard-course-card[data-course-variant="featured"] .progress-track,
+  .dashboard-course-card[data-course-variant="featured"] .dashboard-course-action {
+    grid-column: 2;
+    grid-row: auto;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] h3 {
+    max-width: 100%;
+    font-size: clamp(3.4rem, 15vw, 4.75rem);
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] .dashboard-progress-label {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    text-align: start;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] {
+    grid-template-columns: 1.25rem 5.5rem minmax(0, 1fr);
+    grid-template-rows: auto auto auto auto;
+    gap: 0.75rem;
+    padding-block: 1.25rem;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-course-index {
+    grid-column: 1;
+    grid-row: 1 / 5;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-course-image {
+    grid-column: 2;
+    grid-row: 1;
+    min-height: 6rem;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-course-copy {
+    grid-column: 3;
+    grid-row: 1;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] h3 {
+    font-size: clamp(2rem, 9vw, 3rem);
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-course-tags,
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-next-lesson span {
+    display: none;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-next-lesson {
+    grid-template-columns: minmax(0, 1fr) auto;
+    margin-top: 0.65rem;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-progress-label,
+  .dashboard-course-card[data-course-variant="compact"] .progress-track,
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-course-action {
+    grid-column: 2 / 4;
+    grid-row: auto;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-progress-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-block-start: 0.75rem;
+    border-block-start: 1px solid var(--border-medium);
+    text-align: start;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] .dashboard-progress-label strong {
+    font-size: 2.5rem;
+  }
+
+  .dashboard-game-panel {
+    grid-template-columns: 1fr;
+    margin-top: 4rem;
+    padding: 1.25rem var(--dashboard-gutter);
+  }
+
+  .dashboard-game-heading,
+  .dashboard-game-panel > .button,
+  .dashboard-rank-progress,
+  .dashboard-stat-grid {
+    grid-column: auto;
+    grid-row: auto;
+  }
+
+  .dashboard-game-panel h3 {
+    font-size: clamp(4.5rem, 21vw, 6rem);
+  }
+
+  .dashboard-signal-section {
+    margin-top: 4rem;
+  }
+
+  .dashboard-section-heading--signals {
+    margin: 0;
+    padding: 2.5rem var(--dashboard-gutter) 1.5rem;
+    background: var(--color-bg-warm);
+  }
+
+  .dashboard-section-heading--signals h2 {
+    font-size: clamp(3.5rem, 16vw, 4.75rem);
+  }
+
+  .dashboard-signal-grid {
+    grid-template-columns: 1fr;
+    border: 0;
+    background: transparent;
+  }
+
+  .dashboard-matches-panel,
+  .dashboard-community-panel,
+  .dashboard-schedule-panel {
+    grid-column: auto;
+  }
+
+  .dashboard-signal-panel {
+    padding: 1.25rem var(--dashboard-gutter);
+    border-block-start: 1px solid var(--border-medium);
+  }
+
+  .dashboard-signal-panel > header h3 {
+    font-size: clamp(2.75rem, 12vw, 3.75rem);
+  }
+
+  .dashboard-schedule-list {
+    grid-template-columns: 1fr;
+    gap: 0;
+    background: transparent;
+  }
+
+  .dashboard-schedule-row {
+    padding: 1rem 0;
+    border-block-end: 1px solid rgb(var(--electric-ice-rgb) / 0.2);
+  }
+
+  .dashboard-loading-grid {
+    grid-template-columns: 1fr;
+    padding: 0;
+  }
+
+  .dashboard-skeleton--hero {
+    grid-column: auto;
+  }
+
+  .dashboard-state-card {
+    min-height: calc(100svh - 5rem);
+    border-block-start-width: 2px;
+  }
+}
+
+@media (max-width: 440px) {
+  .dashboard-goal-block {
+    grid-template-columns: 5.25rem minmax(0, 1fr);
+    gap: 0.85rem;
+  }
+
+  .dashboard-goal-ring {
+    width: 5.25rem;
+  }
+
+  .dashboard-week-strip {
+    gap: 0.2rem;
+  }
+
+  .dashboard-week-strip > span {
+    min-height: 2rem;
+    font-size: 0.58rem;
+  }
+
+  .dashboard-match-row {
+    grid-template-columns: 2.65rem minmax(0, 1fr) auto;
+    gap: 0.65rem;
+  }
+
+  .dashboard-match-row > div:nth-child(3) {
+    display: none;
+  }
+
+  .dashboard-rp-delta {
+    min-width: auto;
+    font-size: 0.62rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .dashboard-shell {
+    --dashboard-gutter: 0.75rem;
+  }
+
+  .dashboard-welcome h1 {
+    font-size: 3.7rem;
+  }
+
+  .dashboard-member-card {
+    padding: 0.9rem;
+  }
+
+  .dashboard-member-avatar {
+    width: 3.25rem;
+  }
+
+  .dashboard-goal-block {
+    grid-template-columns: 4.75rem minmax(0, 1fr);
+  }
+
+  .dashboard-goal-ring {
+    width: 4.75rem;
+  }
+
+  .dashboard-goal-copy p {
+    font-size: 0.76rem;
+  }
+
+  .dashboard-course-card[data-course-variant="featured"] h3 {
+    font-size: 2.9rem;
+  }
+
+  .dashboard-game-panel h3 {
+    font-size: 4rem;
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] {
+    grid-template-columns: 1rem 4.75rem minmax(0, 1fr);
+  }
+
+  .dashboard-course-card[data-course-variant="compact"] h3 {
+    font-size: 1.9rem;
+  }
+
+  .dashboard-stat-grid > div,
+  .dashboard-signal-panel {
+    padding-inline: 0.75rem;
+  }
+}

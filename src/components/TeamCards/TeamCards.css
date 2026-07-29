@@ -1,0 +1,235 @@
+﻿.sticky {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+  background-color: var(--base-100);
+}
+
+.sticky.team-desktop,
+.team-mobile {
+  --base-100: var(--electric-navy);
+  --base-200: var(--color-brand-2);
+  --base-300: var(--electric-sky);
+  --base-400: var(--electric-ice);
+  --base-500: var(--electric-cyan);
+  --accent-1: var(--electric-navy);
+  --accent-2: color-mix(in srgb, var(--color-brand) 70%, var(--electric-blue));
+  --accent-3: var(--electric-blue);
+  --accent-4: color-mix(in srgb, var(--electric-navy) 72%, var(--electric-cyan));
+  --accent-5: color-mix(in srgb, var(--color-brand) 82%, var(--electric-blue));
+}
+
+.sticky.team-desktop {
+  background:
+    radial-gradient(circle at 18% 16%, rgb(var(--electric-blue-rgb) / 0.46), transparent 30rem),
+    radial-gradient(circle at 82% 76%, rgb(var(--electric-cyan-rgb) / 0.2), transparent 28rem),
+    linear-gradient(135deg, var(--electric-navy), var(--color-brand-2));
+}
+
+.sticky.team-desktop::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background-image:
+    linear-gradient(rgb(var(--electric-ice-rgb) / 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--electric-ice-rgb) / 0.055) 1px, transparent 1px);
+  background-size: 56px 56px;
+  pointer-events: none;
+}
+
+.sticky-header {
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 250vw;
+  height: 100svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  will-change: transform;
+}
+
+.sticky-header h1 {
+  margin: 0;
+  color: rgb(var(--electric-ice-rgb) / 0.2);
+  font-size: 28vw;
+  letter-spacing: -0.5rem;
+  line-height: 100%;
+}
+
+.card {
+  position: absolute;
+  top: 10%;
+  left: 100%;
+  width: 325px;
+  height: 500px;
+  background-color: var(--base-400);
+  border-radius: 1rem;
+  padding: 1rem;
+  will-change: transform;
+  z-index: 2;
+}
+
+#card-1 {
+  background-color: var(--accent-1);
+}
+
+#card-2 {
+  background-color: var(--accent-2);
+}
+
+#card-3 {
+  background-color: var(--accent-3);
+}
+
+#card-4 {
+  background-color: var(--accent-4);
+}
+
+#card-5 {
+  background-color: var(--accent-5);
+}
+
+.card .card-img {
+  width: 100%;
+  height: 200px;
+  border-radius: 0.5em;
+  overflow: hidden;
+}
+
+.card .card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-content {
+  width: 100%;
+  height: 275px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: #fff;
+  padding: 1rem;
+}
+
+.card-content h2 {
+  font-size: 2.5rem;
+  letter-spacing: -0.05rem;
+}
+
+@media (max-width: 999px) {
+  .team-desktop.sticky {
+    display: none;
+  }
+
+  .team-mobile {
+    position: relative;
+    width: 100%;
+    height: 100svh;
+    overflow: clip;
+    max-width: 100vw;
+    contain: layout paint;
+    clip-path: inset(0);
+    background:
+      radial-gradient(circle at 20% 14%, rgb(var(--color-accent-rgb) / 0.32), transparent 13rem),
+      radial-gradient(circle at 88% 76%, rgb(var(--electric-cyan-rgb) / 0.24), transparent 14rem),
+      linear-gradient(180deg, var(--electric-navy), var(--electric-blue));
+    color: var(--electric-ice);
+    display: block;
+    z-index: 0;
+  }
+
+  .mobile-header {
+    position: absolute;
+    top: 50%;
+    left: clamp(2.75rem, 14vw, 5rem);
+    width: auto;
+    height: auto;
+    display: flex;
+    align-items: center;
+    will-change: transform;
+    pointer-events: none;
+  }
+
+  .mobile-header h1 {
+    margin: 0;
+    color: rgb(var(--electric-ice-rgb) / 0.18);
+    font-size: clamp(5rem, 28vw, 8rem);
+    letter-spacing: 0;
+    line-height: 0.8;
+    white-space: nowrap;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    text-transform: uppercase;
+  }
+
+  .card {
+    position: absolute;
+    top: 31svh;
+    left: 50%;
+    width: min(56vw, 15.5rem);
+    height: min(48svh, 24rem);
+    max-width: none;
+    margin: 0;
+    padding: 0.7rem;
+    border-radius: 0.85rem;
+    will-change: transform, opacity;
+    box-shadow: 0 1rem 0 rgb(var(--electric-navy-rgb) / 0.36);
+  }
+
+  .card .card-img {
+    height: 42%;
+    margin-bottom: 0;
+    border-radius: 0.55rem;
+  }
+
+  .card-content {
+    height: 58%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.85rem 0.55rem 0.45rem;
+  }
+
+  .card-content h2 {
+    max-width: 100%;
+    font-size: clamp(1.2rem, 7vw, 2rem);
+    line-height: 0.86;
+    letter-spacing: 0;
+    text-wrap: balance;
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+
+  .card-description p {
+    font-size: 0.76rem;
+    line-height: 1.05;
+  }
+}
+
+@media (max-width: 430px) {
+  .mobile-header h1 {
+    font-size: clamp(4.25rem, 28vw, 6.75rem);
+  }
+
+  .card {
+    top: 33svh;
+    width: min(54vw, 14.5rem);
+    height: min(46svh, 22rem);
+  }
+
+  .card-description p {
+    font-size: 0.68rem;
+  }
+}
+
+@media (min-width: 1000px) {
+  .team-mobile {
+    display: none;
+  }
+}
+

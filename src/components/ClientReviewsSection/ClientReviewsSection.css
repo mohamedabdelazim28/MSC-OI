@@ -1,0 +1,97 @@
+.client-reviews-header-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background:
+    radial-gradient(circle at 16% 8%, rgb(var(--electric-cyan-rgb) / 0.18), transparent 22rem),
+    var(--electric-mist);
+  color: var(--color-brand);
+  padding: 8rem 0 6rem;
+}
+
+.client-reviews-header-container .client-reviews-header-content {
+  margin: 0 auto;
+  width: 65%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5rem;
+  text-align: center;
+}
+
+.client-reviews-header-container .client-reviews-header {
+  width: min(100%, 58rem);
+}
+
+.client-reviews-header-container .client-reviews-header h1 {
+  width: 100%;
+  max-width: 100%;
+  font-size: clamp(4.5rem, 9vw, 8rem);
+  line-height: 0.88;
+  text-wrap: balance;
+}
+
+.client-reviews-header-container .client-reviews-header-content .arrow {
+  width: 3rem;
+}
+
+.client-reviews-header-container
+  .client-reviews-header-content
+  .client-reviews-header-copy {
+  width: 50%;
+}
+
+@media (max-width: 1000px) {
+  .client-reviews-header-container .client-reviews-header,
+  .client-reviews-header-container .client-reviews-header-content,
+  .client-reviews-header-container
+    .client-reviews-header-content
+    .client-reviews-header-copy {
+    width: 100%;
+  }
+
+  .client-reviews-header-container {
+    padding: 5rem 0 4rem;
+  }
+
+  .client-reviews-header-container .client-reviews-header-content {
+    gap: 3rem;
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .client-reviews-header-container {
+    padding: 4rem 0 3rem;
+  }
+
+  .client-reviews-header-container .client-reviews-header-content {
+    gap: 2rem;
+    width: 100%;
+    padding: 0;
+  }
+
+  .client-reviews-header-container .client-reviews-header h1 {
+    font-size: clamp(3.25rem, 16vw, 5rem);
+    overflow-wrap: normal;
+    word-break: normal;
+  }
+}
+
+@media (max-width: 480px) {
+  .client-reviews-header-container {
+    padding: 3.5rem 0 2.5rem;
+  }
+
+  .client-reviews-header-container .client-reviews-header-content {
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 340px) {
+  .client-reviews-header-container .client-reviews-header h1 {
+    font-size: clamp(3rem, 15.5vw, 3.3rem);
+  }
+}

@@ -1,0 +1,262 @@
+.showreel {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  height: 86svh;
+  min-height: 560px;
+  background-color: var(--electric-navy);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.showreel .showreel-container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  width: min(100% - 4rem, 1560px);
+  height: calc(100% - 4rem);
+  transform: none;
+  border-radius: 0.5rem;
+  border: 1px solid rgb(var(--electric-cyan-rgb) / 0.35);
+  overflow: hidden;
+}
+
+.showreel-outline-typography {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: clamp(0.12rem, 0.45vh, 0.35rem);
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+
+.showreel-outline-typography__line {
+  --outline-row-offset: clamp(0.75rem, 1vw, 1.5rem);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 0 0 auto;
+  width: 100%;
+  min-width: 0;
+  gap: clamp(4rem, 12vw, 14rem);
+  color: transparent;
+  font-family: "Big Shoulders Display";
+  font-size: clamp(3.5rem, 6.2vw, 7rem);
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 0.72;
+  text-transform: uppercase;
+  white-space: nowrap;
+  -webkit-text-stroke: 1px rgb(var(--electric-ice-rgb) / 0.34);
+  paint-order: stroke fill;
+}
+
+.showreel-outline-typography__line:nth-child(even) {
+  --outline-row-offset: clamp(1.25rem, 2.5vw, 4rem);
+}
+
+.showreel-outline-typography__segment {
+  flex: 0 0 auto;
+}
+
+.showreel-outline-typography__segment:first-child {
+  transform: translateX(var(--outline-row-offset));
+}
+
+.showreel-outline-typography__segment:last-child {
+  transform: translateX(calc(var(--outline-row-offset) * -1));
+}
+
+.showreel-outline-typography__line--accent {
+  -webkit-text-stroke-color: rgb(var(--electric-cyan-rgb) / 0.68);
+}
+
+.showreel .showreel-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.showreel-product-overlay {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  padding: clamp(1rem, 2.5vw, 2rem);
+  background:
+    linear-gradient(180deg, rgb(var(--electric-navy-rgb) / 0.5), transparent 35%, rgb(var(--electric-navy-rgb) / 0.82)),
+    linear-gradient(90deg, rgb(var(--electric-blue-rgb) / 0.18), transparent 46%);
+  color: var(--electric-ice);
+  pointer-events: none;
+}
+
+.showreel-product-overlay__top,
+.showreel-product-overlay__stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: "Geist Mono";
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+}
+
+.showreel-product-overlay__copy {
+  align-self: end;
+  max-width: 56rem;
+  margin-block-end: clamp(2rem, 7vw, 6rem);
+}
+
+.showreel-product-overlay__copy p {
+  margin-bottom: 0.65rem;
+  color: var(--color-accent);
+  font-family: "Geist Mono";
+  font-size: clamp(0.65rem, 1.2vw, 0.85rem);
+  font-weight: 700;
+  letter-spacing: 0.08rem;
+  text-transform: uppercase;
+}
+
+.showreel-product-overlay__copy h2 {
+  max-width: 8ch;
+  color: var(--electric-ice);
+  font-size: clamp(4rem, 10vw, 9rem);
+  line-height: 0.8;
+  text-align: start;
+}
+
+.showreel-product-overlay__stats {
+  justify-content: flex-end;
+}
+
+.showreel-product-overlay__stats span {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  padding-inline-start: 1rem;
+  border-inline-start: 1px solid rgb(var(--electric-ice-rgb) / 0.28);
+}
+
+.showreel-product-overlay__stats strong {
+  color: var(--electric-cyan);
+  font-size: 1rem;
+}
+
+.showreel .volume-icon {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: 2;
+  transform: translate(-50%, -50%);
+  width: 6.5rem;
+  height: 6.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--base-100);
+  color: var(--color-brand);
+  border: 1px solid rgb(var(--border-subtle-rgb) / 0.9);
+  border-radius: 0.5rem;
+  cursor: pointer;
+  padding: 0;
+  transition: background-color 180ms ease, color 180ms ease, box-shadow 180ms ease;
+}
+
+.showreel .volume-icon:hover {
+  background-color: var(--electric-cyan);
+  color: var(--electric-navy);
+}
+
+@media (max-width: 999px) {
+  .showreel {
+    grid-template-rows: minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
+    height: 72svh;
+    min-height: 420px;
+    display: grid;
+    align-items: stretch;
+    padding: 1.25rem;
+  }
+
+  .showreel .showreel-container {
+    grid-row: 1;
+    align-self: center;
+    justify-self: center;
+    min-height: 0;
+    height: calc(100% - 5.5rem);
+    width: calc(100% - 1.5rem);
+    border-radius: 0.5rem;
+  }
+
+  .showreel-outline-typography {
+    justify-content: space-between;
+    gap: 0;
+    padding-block: 0.85rem;
+  }
+
+  .showreel-outline-typography__line {
+    --outline-row-offset: 0.5rem;
+    font-size: clamp(2rem, 7.5vw, 4rem);
+    letter-spacing: -0.035em;
+    line-height: 0.78;
+    -webkit-text-stroke-width: 0.8px;
+  }
+
+  .showreel-outline-typography__line:nth-child(even) {
+    --outline-row-offset: 1rem;
+  }
+
+  .showreel-outline-typography__line:nth-child(n + 7) {
+    display: none;
+  }
+
+  .showreel .volume-icon {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+
+  .showreel-product-overlay__copy {
+    margin-block-end: 4rem;
+  }
+
+  .showreel-product-overlay__copy h2 {
+    font-size: clamp(3.5rem, 15vw, 6rem);
+  }
+
+  .showreel-product-overlay__stats span:nth-child(2) {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .showreel-outline-typography__line {
+    font-size: clamp(1.85rem, 7.8vw, 2.35rem);
+    letter-spacing: -0.03em;
+  }
+
+  .showreel-outline-typography__line:nth-child(6) {
+    display: none;
+  }
+
+  .showreel-product-overlay__top span:first-child,
+  .showreel-product-overlay__stats span:last-child {
+    display: none;
+  }
+
+  .showreel-product-overlay__top {
+    justify-content: flex-end;
+  }
+
+  .showreel-product-overlay__copy h2 {
+    font-size: clamp(3rem, 17vw, 4.5rem);
+  }
+}

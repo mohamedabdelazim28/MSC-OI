@@ -1,0 +1,127 @@
+.spotlight {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background-color: var(--electric-blue);
+  color: var(--electric-ice);
+  overflow: hidden;
+}
+
+.spotlight .marquees {
+  position: relative;
+  width: 100%;
+  height: 150svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.spotlight .marquee-container {
+  position: relative;
+  width: 125%;
+  height: 250px;
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.spotlight .marquee {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translate3d(0, -50%, 0);
+  display: flex;
+  gap: 1em;
+  will-change: transform;
+}
+
+.spotlight #marquee-1 .marquee,
+.spotlight #marquee-3 .marquee {
+  transform: translate3d(-15%, -50%, 0);
+}
+
+.spotlight .marquee-img-item {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid rgb(var(--electric-ice-rgb) / 0.16);
+}
+
+.spotlight .marquee-img-item.marquee-text-item {
+  flex: 1;
+}
+
+.spotlight .marquee-img-item h1 {
+  text-transform: uppercase;
+  font-family: "Big Shoulders Display", sans-serif;
+  font-weight: 900;
+  font-size: clamp(2.5rem, 8vw, 4.25rem);
+  line-height: 0.9;
+  letter-spacing: -0.125rem;
+  word-break: keep-all;
+}
+
+.spotlight .marquee-img-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.spotlight .marquee-img-item h1 .char {
+  will-change: font-weight;
+}
+
+@media (max-width: 1000px) {
+  .spotlight .marquees {
+    height: 100svh;
+  }
+
+  .spotlight .marquee-container {
+    width: 250%;
+    height: 150px;
+  }
+
+  .spotlight #marquee-2 .marquee,
+  .spotlight #marquee-4 .marquee {
+    transform: translate3d(-35%, -50%, 0);
+  }
+
+  .spotlight .marquee-img-item h1 {
+    font-size: clamp(2rem, 6vw, 2.5rem);
+  }
+}
+
+@media (max-width: 640px) {
+  .spotlight .marquees {
+    height: 80svh;
+  }
+
+  .spotlight .marquee-container {
+    height: 120px;
+  }
+
+  .spotlight .marquee-img-item h1 {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+  }
+}
+
+@media (max-width: 480px) {
+  .spotlight .marquees {
+    height: 72svh;
+  }
+
+  .spotlight .marquee-container {
+    height: 100px;
+    margin-bottom: 0.65rem;
+  }
+
+  .spotlight .marquee-img-item h1 {
+    font-size: clamp(1.2rem, 5vw, 1.6rem);
+    letter-spacing: -0.05rem;
+  }
+}
